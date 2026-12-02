@@ -1,0 +1,26 @@
+{
+    "prefix": "arcticons",
+    "name": "Arcticons",
+    "total": 15457,
+    "author": {
+        "name": "Donnnno",
+        "url": "https://github.com/Arcticons-Team/Arcticons"
+    },
+    "license": {
+        "title": "CC BY-SA 4.0",
+        "spdx": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "samples": [
+        "instagram",
+        "color-capture"
+    ],
+    "height": 48,
+    "displayHeight": 24,
+    "category": "High Detail",
+    "tags": [
+        "Precise Shapes",
+        "Has Padding"
+    ],
+    "palette": false
+}
