@@ -17149,7 +17149,10 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gaijin-pass */
     case GaijinPass = 'arcticons:gaijin-pass';
 
-    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gakumasu */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/arcticons?icon=arcticons:gakumasu
+     */
     case Gakumasu = 'arcticons:gakumasu';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:galatasaray */
