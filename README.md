@@ -47,8 +47,8 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `arcticons` |
-| Icons | 15,456 |
-| Deprecated icons | 101 (hidden by Iconify, still rendered) |
+| Icons | 16,005 |
+| Deprecated icons | 95 (hidden by Iconify, still rendered) |
 | Author | [Donnnno](https://github.com/Arcticons-Team/Arcticons) |
 | License | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (`CC-BY-SA-4.0`) |
 | Category | High Detail |

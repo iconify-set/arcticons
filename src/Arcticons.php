@@ -727,6 +727,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:abslmf-investor-app */
     case AbslmfInvestorApp = 'arcticons:abslmf-investor-app';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:absorb */
+    case Absorb = 'arcticons:absorb';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:abstruct */
     case Abstruct = 'arcticons:abstruct';
 
@@ -763,6 +766,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:acca */
     case Acca = 'arcticons:acca';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:accent */
+    case Accent = 'arcticons:accent';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:access */
     case Access = 'arcticons:access';
 
@@ -796,11 +802,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:acecraft */
     case Acecraft = 'arcticons:acecraft';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:acfreedom */
+    case Acfreedom = 'arcticons:acfreedom';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:achikaps */
     case Achikaps = 'arcticons:achikaps';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:achromatic-kwgt */
     case AchromaticKwgt = 'arcticons:achromatic-kwgt';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ackify */
+    case Ackify = 'arcticons:ackify';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:acko */
     case Acko = 'arcticons:acko';
@@ -816,6 +828,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:acode */
     case Acode = 'arcticons:acode';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:acoop-nagano */
+    case AcoopNagano = 'arcticons:acoop-nagano';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:acorns */
     case Acorns = 'arcticons:acorns';
@@ -847,6 +862,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:activebuilding */
     case Activebuilding = 'arcticons:activebuilding';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:activepieces */
+    case Activepieces = 'arcticons:activepieces';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:activex */
     case Activex = 'arcticons:activex';
 
@@ -864,6 +882,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:activobank */
     case Activobank = 'arcticons:activobank';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:actual */
+    case Actual = 'arcticons:actual';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:actual-budget */
+    case ActualBudget = 'arcticons:actual-budget';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:acura */
     case Acura = 'arcticons:acura';
@@ -924,6 +948,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:adbmanager */
     case Adbmanager = 'arcticons:adbmanager';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:adclose */
+    case Adclose = 'arcticons:adclose';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:add-text */
     case AddText = 'arcticons:add-text';
@@ -1267,6 +1294,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:age-of-history-3 */
     case AgeOfHistory_3 = 'arcticons:age-of-history-3';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:agelapse */
+    case Agelapse = 'arcticons:agelapse';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:agenda */
     case Agenda = 'arcticons:agenda';
 
@@ -1549,6 +1579,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:akakce */
     case Akakce = 'arcticons:akakce';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:akaunting */
+    case Akaunting = 'arcticons:akaunting';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:akbank */
     case Akbank = 'arcticons:akbank';
 
@@ -1560,6 +1593,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:akinator */
     case Akinator = 'arcticons:akinator';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:akippa */
+    case Akippa = 'arcticons:akippa';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:akkoma */
     case Akkoma = 'arcticons:akkoma';
@@ -1647,6 +1683,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:albion-online */
     case AlbionOnline = 'arcticons:albion-online';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:albo */
+    case Albo = 'arcticons:albo';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:alchemist */
+    case Alchemist = 'arcticons:alchemist';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:alchemy-2 */
     case Alchemy_2 = 'arcticons:alchemy-2';
@@ -1909,6 +1951,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:alpimaps */
     case Alpimaps = 'arcticons:alpimaps';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:alpine-lines */
+    case AlpineLines = 'arcticons:alpine-lines';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:alpine-linux */
+    case AlpineLinux = 'arcticons:alpine-linux';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:alpinelinux */
     case Alpinelinux = 'arcticons:alpinelinux';
 
@@ -2038,6 +2086,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amazon-visa */
     case AmazonVisa = 'arcticons:amazon-visa';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amazon-web-services */
+    case AmazonWebServices = 'arcticons:amazon-web-services';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amazon-workspaces */
     case AmazonWorkspaces = 'arcticons:amazon-workspaces';
 
@@ -2082,6 +2133,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amc-theatres */
     case AmcTheatres = 'arcticons:amc-theatres';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amd */
+    case Amd = 'arcticons:amd';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amd-link */
     case AmdLink = 'arcticons:amd-link';
@@ -2178,6 +2232,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amtrak */
     case Amtrak = 'arcticons:amtrak';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amway */
+    case Amway = 'arcticons:amway';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:amy-team */
     case AmyTeam = 'arcticons:amy-team';
@@ -2506,11 +2563,23 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:annelids */
     case Annelids = 'arcticons:annelids';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:anomalous-coffee-machine-1 */
+    case AnomalousCoffeeMachine_1 = 'arcticons:anomalous-coffee-machine-1';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:anomalous-coffee-machine-2 */
+    case AnomalousCoffeeMachine_2 = 'arcticons:anomalous-coffee-machine-2';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:anomalous-coffee-machine-3 */
+    case AnomalousCoffeeMachine_3 = 'arcticons:anomalous-coffee-machine-3';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:anonaddy */
     case Anonaddy = 'arcticons:anonaddy';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:anonymous-messenger */
     case AnonymousMessenger = 'arcticons:anonymous-messenger';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:anonymous-overflow */
+    case AnonymousOverflow = 'arcticons:anonymous-overflow';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:anonymousmessenger-alt */
     case AnonymousmessengerAlt = 'arcticons:anonymousmessenger-alt';
@@ -2526,6 +2595,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:anotherterm */
     case Anotherterm = 'arcticons:anotherterm';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ansible */
+    case Ansible = 'arcticons:ansible';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ant-legion */
     case AntLegion = 'arcticons:ant-legion';
@@ -2902,6 +2974,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:apple */
     case Apple = 'arcticons:apple';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:apple-music */
+    case AppleMusic = 'arcticons:apple-music';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:apple-photos */
     case ApplePhotos = 'arcticons:apple-photos';
 
@@ -2947,6 +3022,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:appopsx */
     case Appopsx = 'arcticons:appopsx';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:apprise */
+    case Apprise = 'arcticons:apprise';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:apps */
     case Apps = 'arcticons:apps';
 
@@ -2970,6 +3048,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:appsfree */
     case Appsfree = 'arcticons:appsfree';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:appshare */
+    case Appshare = 'arcticons:appshare';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:appsheet */
     case Appsheet = 'arcticons:appsheet';
@@ -3010,11 +3091,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:aptoide */
     case Aptoide = 'arcticons:aptoide';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:aptoide-games */
+    case AptoideGames = 'arcticons:aptoide-games';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:aqara-home */
     case AqaraHome = 'arcticons:aqara-home';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:aqua */
     case Aqua = 'arcticons:aqua';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:aqua-bsd */
+    case AquaBsd = 'arcticons:aqua-bsd';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:aqua-mail */
     case AquaMail = 'arcticons:aqua-mail';
@@ -3067,11 +3154,11 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arccreate */
     case Arccreate = 'arcticons:arccreate';
 
-    /**
-     * @deprecated Iconify removed this icon from the set but still serves it.
-     * @see https://icones.js.org/collection/arcticons?icon=arcticons:arch
-     */
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arch */
     case Arch = 'arcticons:arch';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arch-linux */
+    case ArchLinux = 'arcticons:arch-linux';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arch-packages */
     case ArchPackages = 'arcticons:arch-packages';
@@ -3087,6 +3174,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:archive-reader-ao3 */
     case ArchiveReaderAo3 = 'arcticons:archive-reader-ao3';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:archivebox */
+    case Archivebox = 'arcticons:archivebox';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:archivetune */
     case Archivetune = 'arcticons:archivetune';
@@ -3153,6 +3243,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ardmediathek */
     case Ardmediathek = 'arcticons:ardmediathek';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arduino */
+    case Arduino = 'arcticons:arduino';
 
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
@@ -3238,6 +3331,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:armworkout */
     case Armworkout = 'arcticons:armworkout';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arogga */
+    case Arogga = 'arcticons:arogga';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:aroma-joes */
     case AromaJoes = 'arcticons:aroma-joes';
 
@@ -3252,6 +3348,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arrow-escape */
     case ArrowEscape = 'arcticons:arrow-escape';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arrow-escape-alt */
+    case ArrowEscapeAlt = 'arcticons:arrow-escape-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:arrows */
     case Arrows = 'arcticons:arrows';
@@ -3430,6 +3529,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:aston-martin */
     case AstonMartin = 'arcticons:aston-martin';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:astro-loop */
+    case AstroLoop = 'arcticons:astro-loop';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:astropay */
     case Astropay = 'arcticons:astropay';
 
@@ -3555,6 +3657,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:atrad-stock-trading */
     case AtradStockTrading = 'arcticons:atrad-stock-trading';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:atrium */
+    case Atrium = 'arcticons:atrium';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:attacktheblock */
     case Attacktheblock = 'arcticons:attacktheblock';
@@ -3766,6 +3871,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:autenticacao-gov */
     case AutenticacaoGov = 'arcticons:autenticacao-gov';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:authelia */
+    case Authelia = 'arcticons:authelia';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:authenticate */
     case Authenticate = 'arcticons:authenticate';
 
@@ -3780,6 +3888,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:authenticator-pro */
     case AuthenticatorPro = 'arcticons:authenticator-pro';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:authentik */
+    case Authentik = 'arcticons:authentik';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:authnkey */
     case Authnkey = 'arcticons:authnkey';
@@ -4213,6 +4324,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:baidu-tieba */
     case BaiduTieba = 'arcticons:baidu-tieba';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:baikal */
+    case Baikal = 'arcticons:baikal';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bajaj-finserv */
     case BajajFinserv = 'arcticons:bajaj-finserv';
 
@@ -4456,11 +4570,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:baseline */
     case Baseline = 'arcticons:baseline';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:baserow */
+    case Baserow = 'arcticons:baserow';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:baseus */
     case Baseus = 'arcticons:baseus';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:basic-fit */
     case BasicFit = 'arcticons:basic-fit';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:basicsync */
+    case Basicsync = 'arcticons:basicsync';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:basit */
     case Basit = 'arcticons:basit';
@@ -4470,6 +4590,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:basketball */
     case Basketball = 'arcticons:basketball';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:baskin-robbins */
+    case BaskinRobbins = 'arcticons:baskin-robbins';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:batdongsancomvn */
     case Batdongsancomvn = 'arcticons:batdongsancomvn';
@@ -4554,6 +4677,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bazaar */
     case Bazaar = 'arcticons:bazaar';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bazarr */
+    case Bazarr = 'arcticons:bazarr';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bazos */
     case Bazos = 'arcticons:bazos';
@@ -4657,6 +4783,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bctt */
     case Bctt = 'arcticons:bctt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bd-train-tracking */
+    case BdTrainTracking = 'arcticons:bd-train-tracking';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bdo-digital-banking */
     case BdoDigitalBanking = 'arcticons:bdo-digital-banking';
 
@@ -4686,6 +4815,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:be-well */
     case BeWell = 'arcticons:be-well';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:beacondb */
+    case Beacondb = 'arcticons:beacondb';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:beaky-news */
     case BeakyNews = 'arcticons:beaky-news';
@@ -4966,6 +5098,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bewakoof */
     case Bewakoof = 'arcticons:bewakoof';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bewcloud */
+    case Bewcloud = 'arcticons:bewcloud';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bewet */
     case Bewet = 'arcticons:bewet';
 
@@ -5110,6 +5245,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bilibili */
     case Bilibili = 'arcticons:bilibili';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bilibili-comics */
+    case BilibiliComics = 'arcticons:bilibili-comics';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bilka-plus */
     case BilkaPlus = 'arcticons:bilka-plus';
 
@@ -5178,6 +5316,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bind-hosts */
     case BindHosts = 'arcticons:bind-hosts';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bind9 */
+    case Bind9 = 'arcticons:bind9';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bined */
     case Bined = 'arcticons:bined';
@@ -5301,6 +5442,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bitlife */
     case Bitlife = 'arcticons:bitlife';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bitmagnet */
+    case Bitmagnet = 'arcticons:bitmagnet';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bitmask */
     case Bitmask = 'arcticons:bitmask';
@@ -5527,6 +5671,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:block-puzzle-plus */
     case BlockPuzzlePlus = 'arcticons:block-puzzle-plus';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:block-sort */
+    case BlockSort = 'arcticons:block-sort';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:block-this */
     case BlockThis = 'arcticons:block-this';
 
@@ -5583,6 +5730,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bloom */
     case Bloom = 'arcticons:bloom';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bloom-notes */
+    case BloomNotes = 'arcticons:bloom-notes';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bloomee */
     case Bloomee = 'arcticons:bloomee';
@@ -5929,6 +6079,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bookshelf */
     case Bookshelf = 'arcticons:bookshelf';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bookstack */
+    case Bookstack = 'arcticons:bookstack';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:booksy */
     case Booksy = 'arcticons:booksy';
 
@@ -5980,11 +6133,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bootspruefungde-app */
     case BootspruefungdeApp = 'arcticons:bootspruefungde-app';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bootstrap */
+    case Bootstrap = 'arcticons:bootstrap';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:borealis */
     case Borealis = 'arcticons:borealis';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:boredpanda */
     case Boredpanda = 'arcticons:boredpanda';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:borg */
+    case Borg = 'arcticons:borg';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:borrowbox */
     case Borrowbox = 'arcticons:borrowbox';
@@ -6102,6 +6261,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:brace */
     case Brace = 'arcticons:brace';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:brack */
+    case Brack = 'arcticons:brack';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:brackeyside */
     case Brackeyside = 'arcticons:brackeyside';
@@ -6252,6 +6414,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:brilliant */
     case Brilliant = 'arcticons:brilliant';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:brilliant-connect */
+    case BrilliantConnect = 'arcticons:brilliant-connect';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:brimo */
     case Brimo = 'arcticons:brimo';
@@ -6442,6 +6607,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:buienradar */
     case Buienradar = 'arcticons:buienradar';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:buildcores */
+    case Buildcores = 'arcticons:buildcores';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:buildings-for-minecraft-pe */
     case BuildingsForMinecraftPe = 'arcticons:buildings-for-minecraft-pe';
 
@@ -6610,6 +6778,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bxactions */
     case Bxactions = 'arcticons:bxactions';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:byair */
+    case Byair = 'arcticons:byair';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:bybit */
     case Bybit = 'arcticons:bybit';
 
@@ -6666,6 +6837,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cache-cleaner */
     case CacheCleaner = 'arcticons:cache-cleaner';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:caddy */
+    case Caddy = 'arcticons:caddy';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:caelus-icon-pack */
     case CaelusIconPack = 'arcticons:caelus-icon-pack';
@@ -7522,6 +7696,15 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:caliber */
     case Caliber = 'arcticons:caliber';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:calibre */
+    case Calibre = 'arcticons:calibre';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:calibre-web */
+    case CalibreWeb = 'arcticons:calibre-web';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:calibre-web-companion */
+    case CalibreWebCompanion = 'arcticons:calibre-web-companion';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:calibrecompanion */
     case Calibrecompanion = 'arcticons:calibrecompanion';
 
@@ -7530,6 +7713,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:calisteniapp */
     case Calisteniapp = 'arcticons:calisteniapp';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:calisthenics-memory */
+    case CalisthenicsMemory = 'arcticons:calisthenics-memory';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:calistree */
     case Calistree = 'arcticons:calistree';
@@ -7707,6 +7893,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cannabis-leaf */
     case CannabisLeaf = 'arcticons:cannabis-leaf';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cannes-agenda */
+    case CannesAgenda = 'arcticons:cannes-agenda';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cannes-jardin */
+    case CannesJardin = 'arcticons:cannes-jardin';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:canon-print-service */
     case CanonPrintService = 'arcticons:canon-print-service';
@@ -7900,6 +8092,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:casamentospt */
     case Casamentospt = 'arcticons:casamentospt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:casaos */
+    case Casaos = 'arcticons:casaos';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:casas-bahia */
     case CasasBahia = 'arcticons:casas-bahia';
 
@@ -7944,6 +8139,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:castlevania */
     case Castlevania = 'arcticons:castlevania';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:castopod */
+    case Castopod = 'arcticons:castopod';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:castorama-france */
     case CastoramaFrance = 'arcticons:castorama-france';
@@ -8104,6 +8302,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:celse */
     case Celse = 'arcticons:celse';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cembra */
+    case Cembra = 'arcticons:cembra';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cemiuiler */
     case Cemiuiler = 'arcticons:cemiuiler';
 
@@ -8176,6 +8377,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cgeo */
     case Cgeo = 'arcticons:cgeo';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cgit */
+    case Cgit = 'arcticons:cgit';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cgit-alt */
+    case CgitAlt = 'arcticons:cgit-alt';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cgv-cinemas */
     case CgvCinemas = 'arcticons:cgv-cinemas';
 
@@ -8196,6 +8403,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chai */
     case Chai = 'arcticons:chai';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chalkboard */
+    case Chalkboard = 'arcticons:chalkboard';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chalkpad */
     case Chalkpad = 'arcticons:chalkpad';
@@ -8320,6 +8530,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:checkudvej */
     case Checkudvej = 'arcticons:checkudvej';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:checkup */
+    case Checkup = 'arcticons:checkup';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cheetah-keyboard */
     case CheetahKeyboard = 'arcticons:cheetah-keyboard';
 
@@ -8413,6 +8626,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chime */
     case Chime = 'arcticons:chime';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chimera-linux */
+    case ChimeraLinux = 'arcticons:chimera-linux';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chimera-recollect */
     case ChimeraRecollect = 'arcticons:chimera-recollect';
 
@@ -8433,6 +8649,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:china-mobile */
     case ChinaMobile = 'arcticons:china-mobile';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:china-mobile-smart-home */
+    case ChinaMobileSmartHome = 'arcticons:china-mobile-smart-home';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:china-railway */
     case ChinaRailway = 'arcticons:china-railway';
@@ -8463,6 +8682,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chmate */
     case Chmate = 'arcticons:chmate';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chogan */
+    case Chogan = 'arcticons:chogan';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chogue */
     case Chogue = 'arcticons:chogue';
@@ -8499,6 +8721,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chorus-pro */
     case ChorusPro = 'arcticons:chorus-pro';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chotobill */
+    case Chotobill = 'arcticons:chotobill';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:chotot */
     case Chotot = 'arcticons:chotot';
@@ -8851,6 +9076,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:claw */
     case Claw = 'arcticons:claw';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:clean-your-tv */
+    case CleanYourTv = 'arcticons:clean-your-tv';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cleaner */
     case Cleaner = 'arcticons:cleaner';
 
@@ -9001,8 +9229,20 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cloud-mimedia */
     case CloudMimedia = 'arcticons:cloud-mimedia';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cloudflare */
+    case Cloudflare = 'arcticons:cloudflare';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cloudflare-alt */
+    case CloudflareAlt = 'arcticons:cloudflare-alt';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cloudflare-workers */
+    case CloudflareWorkers = 'arcticons:cloudflare-workers';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cloudmoon */
     case Cloudmoon = 'arcticons:cloudmoon';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cloudron */
+    case Cloudron = 'arcticons:cloudron';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cloudstream */
     case Cloudstream = 'arcticons:cloudstream';
@@ -9052,8 +9292,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:clusterduck */
     case Clusterduck = 'arcticons:clusterduck';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cmake */
+    case Cmake = 'arcticons:cmake';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cmas */
     case Cmas = 'arcticons:cmas';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cmb */
+    case Cmb = 'arcticons:cmb';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cmb-life */
     case CmbLife = 'arcticons:cmb-life';
@@ -9096,6 +9342,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:coca-cola */
     case CocaCola = 'arcticons:coca-cola';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cockpit */
+    case Cockpit = 'arcticons:cockpit';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cocktail-with-grape */
     case CocktailWithGrape = 'arcticons:cocktail-with-grape';
@@ -9250,6 +9499,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:collabora-office */
     case CollaboraOffice = 'arcticons:collabora-office';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:collabora-online */
+    case CollaboraOnline = 'arcticons:collabora-online';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:collaboraoffice */
     case Collaboraoffice = 'arcticons:collaboraoffice';
 
@@ -9316,6 +9568,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:colorfulstage */
     case Colorfulstage = 'arcticons:colorfulstage';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:colorgram */
+    case Colorgram = 'arcticons:colorgram';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:coloringbook */
     case Coloringbook = 'arcticons:coloringbook';
 
@@ -9378,6 +9633,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:comicscreen */
     case Comicscreen = 'arcticons:comicscreen';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:comilp */
+    case Comilp = 'arcticons:comilp';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:comixology */
     case Comixology = 'arcticons:comixology';
@@ -9445,6 +9703,18 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:concordia */
     case Concordia = 'arcticons:concordia';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:conduit */
+    case Conduit = 'arcticons:conduit';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:conduit-gwitko */
+    case ConduitGwitko = 'arcticons:conduit-gwitko';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:conduwuit */
+    case Conduwuit = 'arcticons:conduwuit';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:conduwuit-alt */
+    case ConduwuitAlt = 'arcticons:conduwuit-alt';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:conecte-sus */
     case ConecteSus = 'arcticons:conecte-sus';
 
@@ -9493,6 +9763,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:consumentenbond */
     case Consumentenbond = 'arcticons:consumentenbond';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:consumers-energy */
+    case ConsumersEnergy = 'arcticons:consumers-energy';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:consumidor */
     case Consumidor = 'arcticons:consumidor';
 
@@ -9520,6 +9793,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:continuum */
     case Continuum = 'arcticons:continuum';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:continuwuity */
+    case Continuwuity = 'arcticons:continuwuity';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:control-center */
     case ControlCenter = 'arcticons:control-center';
 
@@ -9537,6 +9813,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:conversations */
     case Conversations = 'arcticons:conversations';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:conversejs */
+    case Conversejs = 'arcticons:conversejs';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:converter */
     case Converter = 'arcticons:converter';
@@ -9589,8 +9868,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:coop */
     case Coop = 'arcticons:coop';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:coop-ch */
+    case CoopCh = 'arcticons:coop-ch';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:coop-plus */
     case CoopPlus = 'arcticons:coop-plus';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:coop-supercard */
+    case CoopSupercard = 'arcticons:coop-supercard';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cooper */
     case Cooper = 'arcticons:cooper';
@@ -9600,6 +9885,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:coppel */
     case Coppel = 'arcticons:coppel';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:copyparty */
+    case Copyparty = 'arcticons:copyparty';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:copyparty-alt */
+    case CopypartyAlt = 'arcticons:copyparty-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cora */
     case Cora = 'arcticons:cora';
@@ -9658,6 +9949,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cosmosdirekt */
     case Cosmosdirekt = 'arcticons:cosmosdirekt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cosmovisor */
+    case Cosmovisor = 'arcticons:cosmovisor';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:costa */
     case Costa = 'arcticons:costa';
 
@@ -9675,6 +9969,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:countdown */
     case Countdown = 'arcticons:countdown';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:counter */
+    case Counter = 'arcticons:counter';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:countries-been */
     case CountriesBeen = 'arcticons:countries-been';
@@ -9804,6 +10101,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:creality-cloud */
     case CrealityCloud = 'arcticons:creality-cloud';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:create-shortcut */
+    case CreateShortcut = 'arcticons:create-shortcut';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:creative */
     case Creative = 'arcticons:creative';
@@ -9970,6 +10270,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:crumbl */
     case Crumbl = 'arcticons:crumbl';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:crun */
+    case Crun = 'arcticons:crun';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:crunchyroll */
     case Crunchyroll = 'arcticons:crunchyroll';
 
@@ -9994,6 +10297,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cryptomator */
     case Cryptomator = 'arcticons:cryptomator';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:cryptpad */
+    case Cryptpad = 'arcticons:cryptpad';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:crystal-lang */
+    case CrystalLang = 'arcticons:crystal-lang';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:crystal-para-samsung-internet */
     case CrystalParaSamsungInternet = 'arcticons:crystal-para-samsung-internet';
 
@@ -10011,6 +10320,15 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:csr-racing-2 */
     case CsrRacing_2 = 'arcticons:csr-racing-2';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:css-active365 */
+    case CssActive365 = 'arcticons:css-active365';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:css-coin */
+    case CssCoin = 'arcticons:css-coin';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:css-enjoy365 */
+    case CssEnjoy365 = 'arcticons:css-enjoy365';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ct-magazin */
     case CtMagazin = 'arcticons:ct-magazin';
@@ -10480,8 +10798,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:daserste */
     case Daserste = 'arcticons:daserste';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dasharr */
+    case Dasharr = 'arcticons:dasharr';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dashboard */
     case Dashboard = 'arcticons:dashboard';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dashdot */
+    case Dashdot = 'arcticons:dashdot';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dasher */
     case Dasher = 'arcticons:dasher';
@@ -10491,6 +10815,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dashwallet */
     case Dashwallet = 'arcticons:dashwallet';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dashy */
+    case Dashy = 'arcticons:dashy';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:data-card-pass */
+    case DataCardPass = 'arcticons:data-card-pass';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:data-monitor */
     case DataMonitor = 'arcticons:data-monitor';
@@ -10521,6 +10851,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:daviplata */
     case Daviplata = 'arcticons:daviplata';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dawarich */
+    case Dawarich = 'arcticons:dawarich';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dawdle */
     case Dawdle = 'arcticons:dawdle';
@@ -10618,6 +10951,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ddccare */
     case Ddccare = 'arcticons:ddccare';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ddclient */
+    case Ddclient = 'arcticons:ddclient';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ddf-guide */
     case DdfGuide = 'arcticons:ddf-guide';
 
@@ -10665,6 +11001,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:debeka-meine-gesundheit */
     case DebekaMeineGesundheit = 'arcticons:debeka-meine-gesundheit';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:debian */
+    case Debian = 'arcticons:debian';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:debiandroid */
     case Debiandroid = 'arcticons:debiandroid';
@@ -10885,6 +11224,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:democracy */
     case Democracy = 'arcticons:democracy';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:demodulate */
+    case Demodulate = 'arcticons:demodulate';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:den-danske-ordbog */
     case DenDanskeOrdbog = 'arcticons:den-danske-ordbog';
 
@@ -10896,6 +11238,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:denns-bio */
     case DennsBio = 'arcticons:denns-bio';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:denwa-relay-service */
+    case DenwaRelayService = 'arcticons:denwa-relay-service';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:departures-live */
     case DeparturesLive = 'arcticons:departures-live';
@@ -10917,6 +11262,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:descomplica-faculdade-digital */
     case DescomplicaFaculdadeDigital = 'arcticons:descomplica-faculdade-digital';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:desec */
+    case Desec = 'arcticons:desec';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:desh-japanese-keyboard */
     case DeshJapaneseKeyboard = 'arcticons:desh-japanese-keyboard';
@@ -11052,6 +11400,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dfv */
     case Dfv = 'arcticons:dfv';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dg-lab */
+    case DgLab = 'arcticons:dg-lab';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dhaaga */
     case Dhaaga = 'arcticons:dhaaga';
@@ -11266,6 +11617,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:digitalesamt */
     case Digitalesamt = 'arcticons:digitalesamt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:digitalocean */
+    case Digitalocean = 'arcticons:digitalocean';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:digitalsignage */
     case Digitalsignage = 'arcticons:digitalsignage';
 
@@ -11274,6 +11628,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:digitap */
     case Digitap = 'arcticons:digitap';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:digitec */
+    case Digitec = 'arcticons:digitec';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:digitox */
     case Digitox = 'arcticons:digitox';
@@ -11383,6 +11740,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:discord-alt-9 */
     case DiscordAlt_9 = 'arcticons:discord-alt-9';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:discourse */
+    case Discourse = 'arcticons:discourse';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:discover */
     case Discover = 'arcticons:discover';
 
@@ -11442,6 +11802,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ditzo-zorg */
     case DitzoZorg = 'arcticons:ditzo-zorg';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:diun */
+    case Diun = 'arcticons:diun';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:divar */
     case Divar = 'arcticons:divar';
@@ -11590,6 +11953,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:doc-scanner */
     case DocScanner = 'arcticons:doc-scanner';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dockcheck */
+    case Dockcheck = 'arcticons:dockcheck';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:docker */
+    case Docker = 'arcticons:docker';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dockwalls */
     case Dockwalls = 'arcticons:dockwalls';
 
@@ -11622,6 +11991,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:docus */
     case Docus = 'arcticons:docus';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:docuseal */
+    case Docuseal = 'arcticons:docuseal';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:docusign */
     case Docusign = 'arcticons:docusign';
@@ -11779,6 +12151,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:douban */
     case Douban = 'arcticons:douban';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:doubao-input-method */
+    case DoubaoInputMethod = 'arcticons:doubao-input-method';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:double-tap */
     case DoubleTap = 'arcticons:double-tap';
 
@@ -11790,6 +12165,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:douglas */
     case Douglas = 'arcticons:douglas';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:doushengsheng */
+    case Doushengsheng = 'arcticons:doushengsheng';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:doutor-value-card */
     case DoutorValueCard = 'arcticons:doutor-value-card';
@@ -11893,6 +12271,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dragonml */
     case Dragonml = 'arcticons:dragonml';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dragynfruit */
+    case Dragynfruit = 'arcticons:dragynfruit';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:drama-player */
     case DramaPlayer = 'arcticons:drama-player';
 
@@ -11922,6 +12303,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:drawer-alt-3 */
     case DrawerAlt_3 = 'arcticons:drawer-alt-3';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:drc */
+    case Drc = 'arcticons:drc';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dream */
     case Dream = 'arcticons:dream';
@@ -11992,6 +12376,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:drm-info */
     case DrmInfo = 'arcticons:drm-info';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:drofus */
+    case Drofus = 'arcticons:drofus';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:drogasil */
     case Drogasil = 'arcticons:drogasil';
 
@@ -12018,6 +12405,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:droidcam-obs */
     case DroidcamObs = 'arcticons:droidcam-obs';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:droiddeck */
+    case Droiddeck = 'arcticons:droiddeck';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:droidedit */
     case Droidedit = 'arcticons:droidedit';
@@ -12072,6 +12462,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:drone-alerts */
     case DroneAlerts = 'arcticons:drone-alerts';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:drone-ci */
+    case DroneCi = 'arcticons:drone-ci';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:dronecast */
     case Dronecast = 'arcticons:dronecast';
@@ -12210,6 +12603,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:duckassist */
     case Duckassist = 'arcticons:duckassist';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:duckassist-1 */
+    case Duckassist_1 = 'arcticons:duckassist-1';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:duckassist-alt */
+    case DuckassistAlt = 'arcticons:duckassist-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:duckduckgo */
     case Duckduckgo = 'arcticons:duckduckgo';
@@ -12598,6 +12997,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:echosos */
     case Echosos = 'arcticons:echosos';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ecinet */
+    case Ecinet = 'arcticons:ecinet';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ecoflow */
     case Ecoflow = 'arcticons:ecoflow';
 
@@ -12627,6 +13029,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ecovacs */
     case Ecovacs = 'arcticons:ecovacs';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ecricket */
+    case Ecricket = 'arcticons:ecricket';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:edadeal */
     case Edadeal = 'arcticons:edadeal';
@@ -12751,6 +13156,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:egg-ns */
     case EggNs = 'arcticons:egg-ns';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:egg-timer */
+    case EggTimer = 'arcticons:egg-timer';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ego-cepte */
     case EgoCepte = 'arcticons:ego-cepte';
 
@@ -12784,6 +13192,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:eitaa */
     case Eitaa = 'arcticons:eitaa';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ejabberd */
+    case Ejabberd = 'arcticons:ejabberd';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:eka2l1 */
     case Eka2l1 = 'arcticons:eka2l1';
 
@@ -12816,6 +13227,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:elapse */
     case Elapse = 'arcticons:elapse';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:elasticsearch */
+    case Elasticsearch = 'arcticons:elasticsearch';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:elasticsearch-alt */
+    case ElasticsearchAlt = 'arcticons:elasticsearch-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:elden-ring-map */
     case EldenRingMap = 'arcticons:elden-ring-map';
@@ -12892,6 +13309,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:elisa */
     case Elisa = 'arcticons:elisa';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:elixir */
+    case Elixir = 'arcticons:elixir';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ella */
     case Ella = 'arcticons:ella';
 
@@ -12915,6 +13335,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:emag */
     case Emag = 'arcticons:emag';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:embargo */
+    case Embargo = 'arcticons:embargo';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:emblem */
     case Emblem = 'arcticons:emblem';
@@ -14296,14 +14719,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:episodes-two */
     case EpisodesTwo = 'arcticons:episodes-two';
 
-    /**
-     * @deprecated Iconify removed this icon from the set but still serves it.
-     * @see https://icones.js.org/collection/arcticons?icon=arcticons:episteme
-     */
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:episteme */
     case Episteme = 'arcticons:episteme';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:epos */
     case Epos = 'arcticons:epos';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:epos-connect */
+    case EposConnect = 'arcticons:epos-connect';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:epos-connect-alt */
+    case EposConnectAlt = 'arcticons:epos-connect-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:eppo */
     case Eppo = 'arcticons:eppo';
@@ -14335,8 +14761,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:equalizer314 */
     case Equalizer314 = 'arcticons:equalizer314';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:equals */
+    case Equals = 'arcticons:equals';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:equate */
     case Equate = 'arcticons:equate';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:equidroid */
+    case Equidroid = 'arcticons:equidroid';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ereader-prestigio */
     case EreaderPrestigio = 'arcticons:ereader-prestigio';
@@ -14346,6 +14778,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ereolen */
     case Ereolen = 'arcticons:ereolen';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ersatztv */
+    case Ersatztv = 'arcticons:ersatztv';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:eruda */
     case Eruda = 'arcticons:eruda';
@@ -14431,6 +14866,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:espejo */
     case Espejo = 'arcticons:espejo';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:esphome */
+    case Esphome = 'arcticons:esphome';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:espn */
     case Espn = 'arcticons:espn';
 
@@ -14478,6 +14916,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:etchdroid */
     case Etchdroid = 'arcticons:etchdroid';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:etebase */
+    case Etebase = 'arcticons:etebase';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:eternity-for-lemmy */
     case EternityForLemmy = 'arcticons:eternity-for-lemmy';
@@ -14752,6 +15193,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:exodus */
     case Exodus = 'arcticons:exodus';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:exodus-90 */
+    case Exodus_90 = 'arcticons:exodus-90';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:exodusprivacy */
     case Exodusprivacy = 'arcticons:exodusprivacy';
 
@@ -14802,6 +15246,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:expressvpn */
     case Expressvpn = 'arcticons:expressvpn';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:extend */
+    case Extend = 'arcticons:extend';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:exteragram */
     case Exteragram = 'arcticons:exteragram';
@@ -14917,6 +15364,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:facetune */
     case Facetune = 'arcticons:facetune';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:factor */
+    case Factor = 'arcticons:factor';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:factory-balls */
     case FactoryBalls = 'arcticons:factory-balls';
 
@@ -14976,6 +15426,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:falou */
     case Falou = 'arcticons:falou';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:famelack */
+    case Famelack = 'arcticons:famelack';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:famileo */
     case Famileo = 'arcticons:famileo';
@@ -15211,6 +15664,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:feast-kwgt */
     case FeastKwgt = 'arcticons:feast-kwgt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fed-login-access */
+    case FedLoginAccess = 'arcticons:fed-login-access';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fedex */
     case Fedex = 'arcticons:fedex';
 
@@ -15261,6 +15717,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:feinstaubwidget */
     case Feinstaubwidget = 'arcticons:feinstaubwidget';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:feishin */
+    case Feishin = 'arcticons:feishin';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:feit-electric */
     case FeitElectric = 'arcticons:feit-electric';
@@ -15460,6 +15919,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:file-shortcut */
     case FileShortcut = 'arcticons:file-shortcut';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:filebrowser */
+    case Filebrowser = 'arcticons:filebrowser';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fileee */
     case Fileee = 'arcticons:fileee';
 
@@ -15469,14 +15931,23 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:filepipe */
     case Filepipe = 'arcticons:filepipe';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:filerun */
+    case Filerun = 'arcticons:filerun';
+
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
      * @see https://icones.js.org/collection/arcticons?icon=arcticons:files
      */
     case Files = 'arcticons:files';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:filestash */
+    case Filestash = 'arcticons:filestash';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:filester */
     case Filester = 'arcticons:filester';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:filimo */
+    case Filimo = 'arcticons:filimo';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fillibri */
     case Fillibri = 'arcticons:fillibri';
@@ -15600,6 +16071,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:finshots */
     case Finshots = 'arcticons:finshots';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:finst */
+    case Finst = 'arcticons:finst';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:firefish */
     case Firefish = 'arcticons:firefish';
@@ -15793,6 +16267,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:flare-social-alt */
     case FlareSocialAlt = 'arcticons:flare-social-alt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:flaresolverr */
+    case Flaresolverr = 'arcticons:flaresolverr';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:flarum */
+    case Flarum = 'arcticons:flarum';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:flash */
     case Flash = 'arcticons:flash';
 
@@ -15804,6 +16284,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:flash-deck */
     case FlashDeck = 'arcticons:flash-deck';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:flash-intensity */
+    case FlashIntensity = 'arcticons:flash-intensity';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:flash-morse-code */
     case FlashMorseCode = 'arcticons:flash-morse-code';
@@ -16288,6 +16771,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:folder-home */
     case FolderHome = 'arcticons:folder-home';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:folder-icon */
+    case FolderIcon = 'arcticons:folder-icon';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:folder-idea */
     case FolderIdea = 'arcticons:folder-idea';
 
@@ -16422,6 +16908,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:follow */
     case Follow = 'arcticons:follow';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:followmyhealth */
+    case Followmyhealth = 'arcticons:followmyhealth';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fomz */
     case Fomz = 'arcticons:fomz';
@@ -16566,6 +17055,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fortnite */
     case Fortnite = 'arcticons:fortnite';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fortran */
+    case Fortran = 'arcticons:fortran';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fortuneo */
     case Fortuneo = 'arcticons:fortuneo';
@@ -16741,6 +17233,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:frankfurter-buchmesse-app */
     case FrankfurterBuchmesseApp = 'arcticons:frankfurter-buchmesse-app';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:frankly */
+    case Frankly = 'arcticons:frankly';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:frases-diarias */
     case FrasesDiarias = 'arcticons:frases-diarias';
 
@@ -16798,6 +17293,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freebox2 */
     case Freebox2 = 'arcticons:freebox2';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freebsd */
+    case Freebsd = 'arcticons:freebsd';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freecell */
     case Freecell = 'arcticons:freecell';
 
@@ -16822,6 +17320,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freedombox */
     case Freedombox = 'arcticons:freedombox';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freeipa */
+    case Freeipa = 'arcticons:freeipa';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freelancer */
     case Freelancer = 'arcticons:freelancer';
 
@@ -16833,6 +17334,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freemobilenetstat */
     case Freemobilenetstat = 'arcticons:freemobilenetstat';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freenet */
+    case Freenet = 'arcticons:freenet';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:freenet-funk */
     case FreenetFunk = 'arcticons:freenet-funk';
@@ -16897,6 +17401,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:fridgefriend */
     case Fridgefriend = 'arcticons:fridgefriend';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:friendica */
+    case Friendica = 'arcticons:friendica';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:friendiqa */
     case Friendiqa = 'arcticons:friendiqa';
 
@@ -16923,6 +17430,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:front */
     case Front = 'arcticons:front';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:frontier */
+    case Frontier = 'arcticons:frontier';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:frontiers */
     case Frontiers = 'arcticons:frontiers';
@@ -17149,6 +17659,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gaijin-pass */
     case GaijinPass = 'arcticons:gaijin-pass';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gakumas */
+    case Gakumas = 'arcticons:gakumas';
+
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
      * @see https://icones.js.org/collection/arcticons?icon=arcticons:gakumasu
@@ -17254,6 +17767,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gamesir */
     case Gamesir = 'arcticons:gamesir';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gamesir-boy */
+    case GamesirBoy = 'arcticons:gamesir-boy';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gamesir-gamehub */
     case GamesirGamehub = 'arcticons:gamesir-gamehub';
 
@@ -17332,6 +17848,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gasflow */
     case Gasflow = 'arcticons:gasflow';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gashacoco */
+    case Gashacoco = 'arcticons:gashacoco';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gasoil-now */
     case GasoilNow = 'arcticons:gasoil-now';
 
@@ -17355,6 +17874,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gauthmath */
     case Gauthmath = 'arcticons:gauthmath';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gazoo-racing */
+    case GazooRacing = 'arcticons:gazoo-racing';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gazprombank */
     case Gazprombank = 'arcticons:gazprombank';
@@ -17449,6 +17971,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gelli */
     case Gelli = 'arcticons:gelli';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:geluidshuis */
+    case Geluidshuis = 'arcticons:geluidshuis';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gemini */
     case Gemini = 'arcticons:gemini';
 
@@ -17484,6 +18009,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:genskill */
     case Genskill = 'arcticons:genskill';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gentoo */
+    case Gentoo = 'arcticons:gentoo';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:geo */
     case Geo = 'arcticons:geo';
@@ -17568,6 +18096,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:get-icon */
     case GetIcon = 'arcticons:get-icon';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:get-mobile */
+    case GetMobile = 'arcticons:get-mobile';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:getapps */
     case Getapps = 'arcticons:getapps';
@@ -17659,6 +18190,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gigsmart-get-gigs */
     case GigsmartGetGigs = 'arcticons:gigsmart-get-gigs';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gimp */
+    case Gimp = 'arcticons:gimp';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ginkgo-art */
     case GinkgoArt = 'arcticons:ginkgo-art';
 
@@ -17673,6 +18207,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gitbook */
     case Gitbook = 'arcticons:gitbook';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gitea */
+    case Gitea = 'arcticons:gitea';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gitfox */
     case Gitfox = 'arcticons:gitfox';
@@ -17694,6 +18231,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gitnex */
     case Gitnex = 'arcticons:gitnex';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gitpod */
+    case Gitpod = 'arcticons:gitpod';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gitsync */
     case Gitsync = 'arcticons:gitsync';
@@ -17718,6 +18258,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glady */
     case Glady = 'arcticons:glady';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glance */
+    case Glance = 'arcticons:glance';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glass-widgets */
     case GlassWidgets = 'arcticons:glass-widgets';
@@ -17797,6 +18340,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glovo-couriers */
     case GlovoCouriers = 'arcticons:glovo-couriers';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glow-hockey */
+    case GlowHockey = 'arcticons:glow-hockey';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glowline */
     case Glowline = 'arcticons:glowline';
 
@@ -17809,8 +18355,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glsbank */
     case Glsbank = 'arcticons:glsbank';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gluetun */
+    case Gluetun = 'arcticons:gluetun';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glxy */
     case Glxy = 'arcticons:glxy';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glyph-museum */
+    case GlyphMuseum = 'arcticons:glyph-museum';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:glyph-notifications */
     case GlyphNotifications = 'arcticons:glyph-notifications';
@@ -17878,6 +18430,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:goblin-tools */
     case GoblinTools = 'arcticons:goblin-tools';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:goblog */
+    case Goblog = 'arcticons:goblog';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:goboult-fit */
+    case GoboultFit = 'arcticons:goboult-fit';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:goca */
     case Goca = 'arcticons:goca';
 
@@ -17896,6 +18454,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:godsdjsradio */
     case Godsdjsradio = 'arcticons:godsdjsradio';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:godsvg */
+    case Godsvg = 'arcticons:godsvg';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:godtsmil */
     case Godtsmil = 'arcticons:godtsmil';
 
@@ -17910,6 +18471,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gogh */
     case Gogh = 'arcticons:gogh';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gogs */
+    case Gogs = 'arcticons:gogs';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:goguma */
     case Goguma = 'arcticons:goguma';
@@ -18514,6 +19078,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gozayaan */
     case Gozayaan = 'arcticons:gozayaan';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gpai */
+    case Gpai = 'arcticons:gpai';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gps-emulator */
     case GpsEmulator = 'arcticons:gps-emulator';
 
@@ -18577,6 +19144,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:graded */
     case Graded = 'arcticons:graded';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:grafana */
+    case Grafana = 'arcticons:grafana';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gramly */
     case Gramly = 'arcticons:gramly';
 
@@ -18612,6 +19182,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:graphionica */
     case Graphionica = 'arcticons:graphionica';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:graphwar-ii */
+    case GraphwarIi = 'arcticons:graphwar-ii';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:grasshopper */
     case Grasshopper = 'arcticons:grasshopper';
@@ -18880,6 +19453,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gymrun */
     case Gymrun = 'arcticons:gymrun';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gymshark */
+    case Gymshark = 'arcticons:gymshark';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:gymtrainer */
     case Gymtrainer = 'arcticons:gymtrainer';
 
@@ -19051,6 +19627,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hanju-tv */
     case HanjuTv = 'arcticons:hanju-tv';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hankyu */
+    case Hankyu = 'arcticons:hankyu';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hankyu-alt */
+    case HankyuAlt = 'arcticons:hankyu-alt';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hannanmaxig */
     case Hannanmaxig = 'arcticons:hannanmaxig';
 
@@ -19090,6 +19672,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:happyshort */
     case Happyshort = 'arcticons:happyshort';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:haproxy */
+    case Haproxy = 'arcticons:haproxy';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:haqibat-elmomen */
     case HaqibatElmomen = 'arcticons:haqibat-elmomen';
 
@@ -19101,6 +19686,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hard-dance */
     case HardDance = 'arcticons:hard-dance';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hardcover */
+    case Hardcover = 'arcticons:hardcover';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hardoff */
     case Hardoff = 'arcticons:hardoff';
@@ -19131,6 +19719,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hasheasily */
     case Hasheasily = 'arcticons:hasheasily';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hashicorp-terraform */
+    case HashicorpTerraform = 'arcticons:hashicorp-terraform';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hashtagdating */
     case Hashtagdating = 'arcticons:hashtagdating';
@@ -19210,6 +19801,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:heads-up */
     case HeadsUp = 'arcticons:heads-up';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:headscale */
+    case Headscale = 'arcticons:headscale';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:headspace */
     case Headspace = 'arcticons:headspace';
 
@@ -19246,6 +19840,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:healthy-living */
     case HealthyLiving = 'arcticons:healthy-living';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hearapy */
+    case Hearapy = 'arcticons:hearapy';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hearoes */
     case Hearoes = 'arcticons:hearoes';
 
@@ -19263,6 +19860,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hearthstone */
     case Hearthstone = 'arcticons:hearthstone';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hearts */
+    case Hearts = 'arcticons:hearts';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:heartscan */
+    case Heartscan = 'arcticons:heartscan';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:heat-it */
     case HeatIt = 'arcticons:heat-it';
@@ -19284,6 +19887,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hedgecam-2 */
     case Hedgecam_2 = 'arcticons:hedgecam-2';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hedgedoc */
+    case Hedgedoc = 'arcticons:hedgedoc';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:heetch */
     case Heetch = 'arcticons:heetch';
@@ -19417,6 +20023,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hexviewer */
     case Hexviewer = 'arcticons:hexviewer';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hey-banco */
+    case HeyBanco = 'arcticons:hey-banco';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:heyfun */
     case Heyfun = 'arcticons:heyfun';
 
@@ -19494,6 +20103,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hiface */
     case Hiface = 'arcticons:hiface';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:highest-aviate */
+    case HighestAviate = 'arcticons:highest-aviate';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hihonor-systemmanager */
     case HihonorSystemmanager = 'arcticons:hihonor-systemmanager';
@@ -19666,6 +20278,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hollow-knight-silksong-alt */
     case HollowKnightSilksongAlt = 'arcticons:hollow-knight-silksong-alt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:homarr */
+    case Homarr = 'arcticons:homarr';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hombli */
     case Hombli = 'arcticons:hombli';
 
@@ -19716,6 +20331,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:homematic-ip */
     case HomematicIp = 'arcticons:homematic-ip';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:homeo-repertory */
+    case HomeoRepertory = 'arcticons:homeo-repertory';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:homepage */
+    case Homepage = 'arcticons:homepage';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:homepass */
     case Homepass = 'arcticons:homepass';
@@ -19825,6 +20446,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hot-stuff */
     case HotStuff = 'arcticons:hot-stuff';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hot-topic */
+    case HotTopic = 'arcticons:hot-topic';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hotdeath */
     case Hotdeath = 'arcticons:hotdeath';
 
@@ -19851,6 +20475,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hourlyreminder */
     case Hourlyreminder = 'arcticons:hourlyreminder';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:house */
+    case House = 'arcticons:house';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:housesigma */
     case Housesigma = 'arcticons:housesigma';
@@ -19968,6 +20595,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:huantai-toolbox */
     case HuantaiToolbox = 'arcticons:huantai-toolbox';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:huashijie-pro */
+    case HuashijiePro = 'arcticons:huashijie-pro';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:huawaihealth */
     case Huawaihealth = 'arcticons:huawaihealth';
@@ -20119,6 +20749,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hue-essentials */
     case HueEssentials = 'arcticons:hue-essentials';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hue-sort */
+    case HueSort = 'arcticons:hue-sort';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hue-spill */
+    case HueSpill = 'arcticons:hue-spill';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hue2 */
     case Hue2 = 'arcticons:hue2';
 
@@ -20130,6 +20766,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:huggingassist */
     case Huggingassist = 'arcticons:huggingassist';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hugo */
+    case Hugo = 'arcticons:hugo';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:hugogame */
     case Hugogame = 'arcticons:hugogame';
@@ -20722,6 +21361,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:indianrail */
     case Indianrail = 'arcticons:indianrail';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:indiapolls */
+    case Indiapolls = 'arcticons:indiapolls';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:indie */
     case Indie = 'arcticons:indie';
 
@@ -20818,6 +21460,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:infosec */
     case Infosec = 'arcticons:infosec';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:infrared */
+    case Infrared = 'arcticons:infrared';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:infraredremote */
     case Infraredremote = 'arcticons:infraredremote';
 
@@ -20844,6 +21489,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:inkredible-pro */
     case InkrediblePro = 'arcticons:inkredible-pro';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:inkscape */
+    case Inkscape = 'arcticons:inkscape';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:inmage */
     case Inmage = 'arcticons:inmage';
@@ -20926,6 +21574,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:instagram-downloader */
     case InstagramDownloader = 'arcticons:instagram-downloader';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:instagram-instants */
+    case InstagramInstants = 'arcticons:instagram-instants';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:instagram-lite */
     case InstagramLite = 'arcticons:instagram-lite';
 
@@ -20973,6 +21624,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:intact */
     case Intact = 'arcticons:intact';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:intel */
+    case Intel = 'arcticons:intel';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:intel-unison */
     case IntelUnison = 'arcticons:intel-unison';
@@ -21064,6 +21718,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:investown */
     case Investown = 'arcticons:investown';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:invidious */
+    case Invidious = 'arcticons:invidious';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:invisible-widget */
     case InvisibleWidget = 'arcticons:invisible-widget';
 
@@ -21136,6 +21793,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:iprint-and-scan-alt */
     case IprintAndScanAlt = 'arcticons:iprint-and-scan-alt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ipsos-isay */
+    case IpsosIsay = 'arcticons:ipsos-isay';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:iptv-pro */
     case IptvPro = 'arcticons:iptv-pro';
 
@@ -21184,6 +21844,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:iris-go */
     case IrisGo = 'arcticons:iris-go';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:iris-ohyama */
+    case IrisOhyama = 'arcticons:iris-ohyama';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:iriunwebcam */
     case Iriunwebcam = 'arcticons:iriunwebcam';
 
@@ -21216,6 +21879,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:iserv */
     case Iserv = 'arcticons:iserv';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ishredder */
+    case Ishredder = 'arcticons:ishredder';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ishtar-commander */
     case IshtarCommander = 'arcticons:ishtar-commander';
@@ -21288,6 +21954,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:itel-launcher */
     case ItelLauncher = 'arcticons:itel-launcher';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:iticket */
+    case Iticket = 'arcticons:iticket';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:itiita */
     case Itiita = 'arcticons:itiita';
@@ -21436,6 +22105,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jal-card */
     case JalCard = 'arcticons:jal-card';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jalan */
+    case Jalan = 'arcticons:jalan';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jamba */
     case Jamba = 'arcticons:jamba';
 
@@ -21531,6 +22203,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jefit */
     case Jefit = 'arcticons:jefit';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jekyll */
+    case Jekyll = 'arcticons:jekyll';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jelbi */
     case Jelbi = 'arcticons:jelbi';
@@ -21649,6 +22324,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jiten */
     case Jiten = 'arcticons:jiten';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jitsi-meet */
+    case JitsiMeet = 'arcticons:jitsi-meet';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jitsimeet */
     case Jitsimeet = 'arcticons:jitsimeet';
 
@@ -21732,6 +22410,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jottacloud */
     case Jottacloud = 'arcticons:jottacloud';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jotter */
+    case Jotter = 'arcticons:jotter';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:journal */
     case Journal = 'arcticons:journal';
@@ -21829,6 +22510,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:jujutsu-kaisen-phantom-parade-alt */
     case JujutsuKaisenPhantomParadeAlt = 'arcticons:jujutsu-kaisen-phantom-parade-alt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:julia-lang */
+    case JuliaLang = 'arcticons:julia-lang';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:julians-editor */
     case JuliansEditor = 'arcticons:julians-editor';
 
@@ -21870,6 +22554,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:just-eat */
     case JustEat = 'arcticons:just-eat';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:just-social */
+    case JustSocial = 'arcticons:just-social';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:just24hours */
     case Just24hours = 'arcticons:just24hours';
@@ -21939,6 +22626,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:k-shop */
     case KShop = 'arcticons:k-shop';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:k3s */
+    case K3s = 'arcticons:k3s';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:k9mail */
     case K9mail = 'arcticons:k9mail';
@@ -22069,11 +22759,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kanapkaman */
     case Kanapkaman = 'arcticons:kanapkaman';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kanboard */
+    case Kanboard = 'arcticons:kanboard';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kancionl */
     case Kancionl = 'arcticons:kancionl';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kangaride */
     case Kangaride = 'arcticons:kangaride';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kanidm */
+    case Kanidm = 'arcticons:kanidm';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kanji-dojo */
     case KanjiDojo = 'arcticons:kanji-dojo';
@@ -22164,6 +22860,9 @@ enum Arcticons: string
      * @see https://icones.js.org/collection/arcticons?icon=arcticons:kate-mobile
      */
     case KateMobile = 'arcticons:kate-mobile';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:katsuya */
+    case Katsuya = 'arcticons:katsuya';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:katwarn */
     case Katwarn = 'arcticons:katwarn';
@@ -22276,11 +22975,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keeta */
     case Keeta = 'arcticons:keeta';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keikyu-store */
+    case KeikyuStore = 'arcticons:keikyu-store';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keio */
     case Keio = 'arcticons:keio';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keio-atman */
     case KeioAtman = 'arcticons:keio-atman';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keiyo-bank */
+    case KeiyoBank = 'arcticons:keiyo-bank';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keks-pay */
     case KeksPay = 'arcticons:keks-pay';
@@ -22350,6 +23055,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keycip */
     case Keycip = 'arcticons:keycip';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keycloak */
+    case Keycloak = 'arcticons:keycloak';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:keylimba */
     case Keylimba = 'arcticons:keylimba';
@@ -22486,6 +23194,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kilog */
     case Kilog = 'arcticons:kilog';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kilter-board */
+    case KilterBoard = 'arcticons:kilter-board';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kimi */
     case Kimi = 'arcticons:kimi';
 
@@ -22563,6 +23274,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kitchen-stories */
     case KitchenStories = 'arcticons:kitchen-stories';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kitchencraft */
+    case Kitchencraft = 'arcticons:kitchencraft';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kitchenowl */
     case Kitchenowl = 'arcticons:kitchenowl';
@@ -22696,6 +23410,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:knowyourlemons */
     case Knowyourlemons = 'arcticons:knowyourlemons';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:koan */
+    case Koan = 'arcticons:koan';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kobo-books */
     case KoboBooks = 'arcticons:kobo-books';
 
@@ -22744,6 +23461,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:komeda-coffee */
     case KomedaCoffee = 'arcticons:komeda-coffee';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:komga */
+    case Komga = 'arcticons:komga';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:komikku */
     case Komikku = 'arcticons:komikku';
 
@@ -22770,6 +23490,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:koober */
     case Koober = 'arcticons:koober';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:koodos-shelf */
+    case KoodosShelf = 'arcticons:koodos-shelf';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:koofr */
     case Koofr = 'arcticons:koofr';
@@ -22848,6 +23571,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kpn-zorg-messenger */
     case KpnZorgMessenger = 'arcticons:kpn-zorg-messenger';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kpt */
+    case Kpt = 'arcticons:kpt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kptncook */
     case Kptncook = 'arcticons:kptncook';
@@ -22999,6 +23725,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kubenav */
     case Kubenav = 'arcticons:kubenav';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kubernetes */
+    case Kubernetes = 'arcticons:kubernetes';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kucoin */
     case Kucoin = 'arcticons:kucoin';
 
@@ -23100,6 +23829,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kyivdigital */
     case Kyivdigital = 'arcticons:kyivdigital';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:kyoto-shinkin-bank */
+    case KyotoShinkinBank = 'arcticons:kyoto-shinkin-bank';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:l-speed */
     case LSpeed = 'arcticons:l-speed';
@@ -23281,6 +24013,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lastpassauthenticator */
     case Lastpassauthenticator = 'arcticons:lastpassauthenticator';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lastwave */
+    case Lastwave = 'arcticons:lastwave';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:latern */
     case Latern = 'arcticons:latern';
 
@@ -23421,6 +24156,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lean-remote */
     case LeanRemote = 'arcticons:lean-remote';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:leantime */
+    case Leantime = 'arcticons:leantime';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:leap-day */
     case LeapDay = 'arcticons:leap-day';
@@ -24115,6 +24853,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:letters-icon-pack */
     case LettersIconPack = 'arcticons:letters-icon-pack';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:letual */
+    case Letual = 'arcticons:letual';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:leumiwallet */
     case Leumiwallet = 'arcticons:leumiwallet';
 
@@ -24232,6 +24973,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:libremtunnel */
     case Libremtunnel = 'arcticons:libremtunnel';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:libreoffice */
+    case Libreoffice = 'arcticons:libreoffice';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:libreoffice-impress-remote */
     case LibreofficeImpressRemote = 'arcticons:libreoffice-impress-remote';
 
@@ -24241,11 +24985,17 @@ enum Arcticons: string
      */
     case Libreofficeviewer = 'arcticons:libreofficeviewer';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:librephotos */
+    case Librephotos = 'arcticons:librephotos';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:librephotosmobile */
     case Librephotosmobile = 'arcticons:librephotosmobile';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:librerapro */
     case Librerapro = 'arcticons:librerapro';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:librerax */
+    case Librerax = 'arcticons:librerax';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:librescore */
     case Librescore = 'arcticons:librescore';
@@ -24268,6 +25018,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:libretube */
     case Libretube = 'arcticons:libretube';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:librewolf */
+    case Librewolf = 'arcticons:librewolf';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:librivox */
     case Librivox = 'arcticons:librivox';
 
@@ -24285,6 +25038,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lichess */
     case Lichess = 'arcticons:lichess';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lidarr */
+    case Lidarr = 'arcticons:lidarr';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lidentit-numrique */
     case LidentitNumrique = 'arcticons:lidentit-numrique';
@@ -24319,6 +25075,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:life */
     case Life = 'arcticons:life';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:life-card */
+    case LifeCard = 'arcticons:life-card';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:life-fitness */
     case LifeFitness = 'arcticons:life-fitness';
 
@@ -24339,6 +25098,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lifecounter */
     case Lifecounter = 'arcticons:lifecounter';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lifelenz */
+    case Lifelenz = 'arcticons:lifelenz';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lifelinker */
     case Lifelinker = 'arcticons:lifelinker';
@@ -24577,6 +25339,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:linex */
     case Linex = 'arcticons:linex';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:linga */
+    case Linga = 'arcticons:linga';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lingodeer */
     case Lingodeer = 'arcticons:lingodeer';
 
@@ -24651,6 +25416,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:linterna */
     case Linterna = 'arcticons:linterna';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:linux */
+    case Linux = 'arcticons:linux';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:linux-deploy */
     case LinuxDeploy = 'arcticons:linux-deploy';
@@ -24757,6 +25525,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:livedv */
     case Livedv = 'arcticons:livedv';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:livekit */
+    case Livekit = 'arcticons:livekit';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:livelo */
     case Livelo = 'arcticons:livelo';
 
@@ -24792,6 +25563,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:llcroplossless */
     case Llcroplossless = 'arcticons:llcroplossless';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lldap */
+    case Lldap = 'arcticons:lldap';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:llolu */
     case Llolu = 'arcticons:llolu';
@@ -24837,6 +25611,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:localsend */
     case Localsend = 'arcticons:localsend';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:location-changer */
+    case LocationChanger = 'arcticons:location-changer';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:location-share */
     case LocationShare = 'arcticons:location-share';
@@ -24928,6 +25705,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:logseq */
     case Logseq = 'arcticons:logseq';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:logstash */
+    case Logstash = 'arcticons:logstash';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lokas */
     case Lokas = 'arcticons:lokas';
 
@@ -25012,6 +25792,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:loqed */
     case Loqed = 'arcticons:loqed';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lorien */
+    case Lorien = 'arcticons:lorien';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lose-weight-men */
     case LoseWeightMen = 'arcticons:lose-weight-men';
 
@@ -25020,6 +25803,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:loterija-slovenije */
     case LoterijaSlovenije = 'arcticons:loterija-slovenije';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lotte-mart */
+    case LotteMart = 'arcticons:lotte-mart';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lottoland */
     case Lottoland = 'arcticons:lottoland';
@@ -25092,6 +25878,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ltecleaner */
     case Ltecleaner = 'arcticons:ltecleaner';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lua */
+    case Lua = 'arcticons:lua';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lubelogger */
+    case Lubelogger = 'arcticons:lubelogger';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:luca */
     case Luca = 'arcticons:luca';
@@ -25227,6 +26019,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lws */
     case Lws = 'arcticons:lws';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lxc */
+    case Lxc = 'arcticons:lxc';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:lxreader */
     case Lxreader = 'arcticons:lxreader';
@@ -25453,8 +26248,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mail-com */
     case MailCom = 'arcticons:mail-com';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mail-in-a-box */
+    case MailInABox = 'arcticons:mail-in-a-box';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mailchimp */
     case Mailchimp = 'arcticons:mailchimp';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mailu */
+    case Mailu = 'arcticons:mailu';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:maingau */
     case Maingau = 'arcticons:maingau';
@@ -25467,6 +26268,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:make-by-kbank */
     case MakeByKbank = 'arcticons:make-by-kbank';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:make-it-mandala */
+    case MakeItMandala = 'arcticons:make-it-mandala';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:make-me-healthy */
     case MakeMeHealthy = 'arcticons:make-me-healthy';
@@ -25575,6 +26379,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:manman-alt-1 */
     case ManmanAlt_1 = 'arcticons:manman-alt-1';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:manman-buy */
+    case ManmanBuy = 'arcticons:manman-buy';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:manoramamax */
     case Manoramamax = 'arcticons:manoramamax';
@@ -25723,8 +26530,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:martins-groceries-to-go */
     case MartinsGroceriesToGo = 'arcticons:martins-groceries-to-go';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:marugame-seimen */
+    case MarugameSeimen = 'arcticons:marugame-seimen';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:marugen-ramen */
     case MarugenRamen = 'arcticons:marugen-ramen';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:maruhachi */
+    case Maruhachi = 'arcticons:maruhachi';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:marumori */
     case Marumori = 'arcticons:marumori';
@@ -25906,8 +26719,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:maxima */
     case Maxima = 'arcticons:maxima';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:maximize */
+    case Maximize = 'arcticons:maximize';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:maya */
     case Maya = 'arcticons:maya';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:maya-personal-ai */
+    case MayaPersonalAi = 'arcticons:maya-personal-ai';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:maybank */
     case Maybank = 'arcticons:maybank';
@@ -25983,6 +26802,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mclaren */
     case Mclaren = 'arcticons:mclaren';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mcloud */
+    case Mcloud = 'arcticons:mcloud';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mcm-axess */
     case McmAxess = 'arcticons:mcm-axess';
@@ -26323,6 +27145,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:meny */
     case Meny = 'arcticons:meny';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:meowdoku */
+    case Meowdoku = 'arcticons:meowdoku';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:meowstodon */
     case Meowstodon = 'arcticons:meowstodon';
 
@@ -26446,8 +27271,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:meta-edits */
     case MetaEdits = 'arcticons:meta-edits';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:meta-muse */
+    case MetaMuse = 'arcticons:meta-muse';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:meta-viewpoints */
     case MetaViewpoints = 'arcticons:meta-viewpoints';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:metabase */
+    case Metabase = 'arcticons:metabase';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:metadataremover */
     case Metadataremover = 'arcticons:metadataremover';
@@ -27211,6 +28042,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:miniflutt */
     case Miniflutt = 'arcticons:miniflutt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:miniflux */
+    case Miniflux = 'arcticons:miniflux';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:minima-kwgt */
     case MinimaKwgt = 'arcticons:minima-kwgt';
 
@@ -27316,6 +28150,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:miro */
     case Miro = 'arcticons:miro';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mirror */
+    case Mirror = 'arcticons:mirror';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mirroring */
     case Mirroring = 'arcticons:mirroring';
 
@@ -27363,6 +28200,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mitoza */
     case Mitoza = 'arcticons:mitoza';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mitra */
+    case Mitra = 'arcticons:mitra';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mitsubishi */
     case Mitsubishi = 'arcticons:mitsubishi';
@@ -27430,11 +28270,20 @@ enum Arcticons: string
      */
     case MjPdfReader = 'arcticons:mj-pdf-reader';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mjlauncher */
+    case Mjlauncher = 'arcticons:mjlauncher';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mju-mobile */
     case MjuMobile = 'arcticons:mju-mobile';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mjweather */
     case Mjweather = 'arcticons:mjweather';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mkdocs-material */
+    case MkdocsMaterial = 'arcticons:mkdocs-material';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mkdocs-material-alt */
+    case MkdocsMaterialAlt = 'arcticons:mkdocs-material-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mlauncher */
     case Mlauncher = 'arcticons:mlauncher';
@@ -27588,6 +28437,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mobywatel */
     case Mobywatel = 'arcticons:mobywatel';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mochy */
+    case Mochy = 'arcticons:mochy';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:moco */
     case Moco = 'arcticons:moco';
@@ -27748,6 +28600,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:money-forward-ic-reader */
     case MoneyForwardIcReader = 'arcticons:money-forward-ic-reader';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:money-forward-me */
+    case MoneyForwardMe = 'arcticons:money-forward-me';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:money-lover */
     case MoneyLover = 'arcticons:money-lover';
 
@@ -27799,6 +28654,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:monitormix */
     case Monitormix = 'arcticons:monitormix';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:monizze */
+    case Monizze = 'arcticons:monizze';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:monk */
     case Monk = 'arcticons:monk';
 
@@ -27819,6 +28677,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:monochrome */
     case Monochrome = 'arcticons:monochrome';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:monochrome-2 */
+    case Monochrome_2 = 'arcticons:monochrome-2';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:monocles-browser */
     case MonoclesBrowser = 'arcticons:monocles-browser';
@@ -27952,6 +28813,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:morhipo */
     case Morhipo = 'arcticons:morhipo';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mornye */
+    case Mornye = 'arcticons:mornye';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:morphe-manager */
     case MorpheManager = 'arcticons:morphe-manager';
 
@@ -28027,6 +28891,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:moto-secure */
     case MotoSecure = 'arcticons:moto-secure';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:moto-sound-flow */
+    case MotoSoundFlow = 'arcticons:moto-sound-flow';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:moto-tag */
     case MotoTag = 'arcticons:moto-tag';
 
@@ -28047,6 +28914,24 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:motonotifications */
     case Motonotifications = 'arcticons:motonotifications';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:motorola-global-connect */
+    case MotorolaGlobalConnect = 'arcticons:motorola-global-connect';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:motorola-image-studio */
+    case MotorolaImageStudio = 'arcticons:motorola-image-studio';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:motorola-mobile-assistant */
+    case MotorolaMobileAssistant = 'arcticons:motorola-mobile-assistant';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:motorola-qira */
+    case MotorolaQira = 'arcticons:motorola-qira';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:motorola-quick-drop */
+    case MotorolaQuickDrop = 'arcticons:motorola-quick-drop';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:motorola-signature-club */
+    case MotorolaSignatureClub = 'arcticons:motorola-signature-club';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:motorsport-com */
     case MotorsportCom = 'arcticons:motorsport-com';
@@ -28447,6 +29332,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:musixmatch */
     case Musixmatch = 'arcticons:musixmatch';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:musl-libc */
+    case MuslLibc = 'arcticons:musl-libc';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:muslim-pro */
     case MuslimPro = 'arcticons:muslim-pro';
 
@@ -28528,6 +29416,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-data-manager */
     case MyDataManager = 'arcticons:my-data-manager';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-day */
+    case MyDay = 'arcticons:my-day';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-desktop-iscreen */
     case MyDesktopIscreen = 'arcticons:my-desktop-iscreen';
 
@@ -28600,6 +29491,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-link-manager */
     case MyLinkManager = 'arcticons:my-link-manager';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-little-pomodoro */
+    case MyLittlePomodoro = 'arcticons:my-little-pomodoro';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-magenta */
     case MyMagenta = 'arcticons:my-magenta';
 
@@ -28608,6 +29502,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-mobifone */
     case MyMobifone = 'arcticons:my-mobifone';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-mobiliar */
+    case MyMobiliar = 'arcticons:my-mobiliar';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:my-mts */
     case MyMts = 'arcticons:my-mts';
@@ -28842,6 +29739,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mycricket */
     case Mycricket = 'arcticons:mycricket';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mycss */
+    case Mycss = 'arcticons:mycss';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:myctu */
     case Myctu = 'arcticons:myctu';
@@ -29092,6 +29992,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mysports */
     case Mysports = 'arcticons:mysports';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mysql */
+    case Mysql = 'arcticons:mysql';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mystc */
     case Mystc = 'arcticons:mystc';
 
@@ -29107,8 +30010,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mysudo */
     case Mysudo = 'arcticons:mysudo';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:myswica */
+    case Myswica = 'arcticons:myswica';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:myswordforandroid */
     case Myswordforandroid = 'arcticons:myswordforandroid';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mysympany */
+    case Mysympany = 'arcticons:mysympany';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:mysynchrony */
     case Mysynchrony = 'arcticons:mysynchrony';
@@ -29221,6 +30130,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:n26 */
     case N26 = 'arcticons:n26';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:n8n */
+    case N8n = 'arcticons:n8n';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nab */
     case Nab = 'arcticons:nab';
 
@@ -29239,8 +30151,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nafath */
     case Nafath = 'arcticons:nafath';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nafco */
+    case Nafco = 'arcticons:nafco';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nagad */
     case Nagad = 'arcticons:nagad';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nagarik-app */
+    case NagarikApp = 'arcticons:nagarik-app';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nagopy-aplin */
     case NagopyAplin = 'arcticons:nagopy-aplin';
@@ -29382,6 +30300,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:navicon */
     case Navicon = 'arcticons:navicon';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:navidrome */
+    case Navidrome = 'arcticons:navidrome';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:navigate */
     case Navigate = 'arcticons:navigate';
@@ -29647,6 +30568,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nerdcalci */
     case Nerdcalci = 'arcticons:nerdcalci';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nerdsteam */
+    case Nerdsteam = 'arcticons:nerdsteam';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:neriplayer */
+    case Neriplayer = 'arcticons:neriplayer';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nerv */
     case Nerv = 'arcticons:nerv';
 
@@ -29677,6 +30604,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:net-generation */
     case NetGeneration = 'arcticons:net-generation';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:net-mo-tv-tokyo */
+    case NetMoTvTokyo = 'arcticons:net-mo-tv-tokyo';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:netbenefits */
     case Netbenefits = 'arcticons:netbenefits';
 
@@ -29686,6 +30616,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:netcraze */
     case Netcraze = 'arcticons:netcraze';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:netdata */
+    case Netdata = 'arcticons:netdata';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:netease-dashen */
+    case NeteaseDashen = 'arcticons:netease-dashen';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:netease-mail */
     case NeteaseMail = 'arcticons:netease-mail';
 
@@ -29694,6 +30630,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:netease-open-class */
     case NeteaseOpenClass = 'arcticons:netease-open-class';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:netease-uu-remote */
+    case NeteaseUuRemote = 'arcticons:netease-uu-remote';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:neteasecloudmusic */
     case Neteasecloudmusic = 'arcticons:neteasecloudmusic';
@@ -29772,6 +30711,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:network-speed */
     case NetworkSpeed = 'arcticons:network-speed';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:network-switch */
+    case NetworkSwitch = 'arcticons:network-switch';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:network-tools */
     case NetworkTools = 'arcticons:network-tools';
@@ -29902,14 +30844,26 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloud-cookbook */
     case NextcloudCookbook = 'arcticons:nextcloud-cookbook';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloud-deck */
+    case NextcloudDeck = 'arcticons:nextcloud-deck';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloud-dev */
+    case NextcloudDev = 'arcticons:nextcloud-dev';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloud-news */
     case NextcloudNews = 'arcticons:nextcloud-news';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloud-notes */
+    case NextcloudNotes = 'arcticons:nextcloud-notes';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloud-services */
     case NextcloudServices = 'arcticons:nextcloud-services';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloud-tables */
     case NextcloudTables = 'arcticons:nextcloud-tables';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloud-talk */
+    case NextcloudTalk = 'arcticons:nextcloud-talk';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloudbookmarks */
     case Nextcloudbookmarks = 'arcticons:nextcloudbookmarks';
@@ -29923,10 +30877,7 @@ enum Arcticons: string
      */
     case Nextclouddev = 'arcticons:nextclouddev';
 
-    /**
-     * @deprecated Iconify removed this icon from the set but still serves it.
-     * @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloudnotes
-     */
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloudnotes */
     case Nextcloudnotes = 'arcticons:nextcloudnotes';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nextcloudsms */
@@ -29991,6 +30942,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nga-client */
     case NgaClient = 'arcticons:nga-client';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nginx */
+    case Nginx = 'arcticons:nginx';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nginx-proxy-manager */
+    case NginxProxyManager = 'arcticons:nginx-proxy-manager';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ngl */
     case Ngl = 'arcticons:ngl';
@@ -30184,6 +31141,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nitro-nation */
     case NitroNation = 'arcticons:nitro-nation';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nixos */
+    case Nixos = 'arcticons:nixos';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:niyox */
     case Niyox = 'arcticons:niyox';
 
@@ -30234,6 +31194,15 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nocria */
     case Nocria = 'arcticons:nocria';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nodebb */
+    case Nodebb = 'arcticons:nodebb';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nodejs */
+    case Nodejs = 'arcticons:nodejs';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nodemon */
+    case Nodemon = 'arcticons:nodemon';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nodevideo */
     case Nodevideo = 'arcticons:nodevideo';
@@ -30289,11 +31258,20 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nomad-sculpt */
     case NomadSculpt = 'arcticons:nomad-sculpt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nonius */
+    case Nonius = 'arcticons:nonius';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nonius-alt */
+    case NoniusAlt = 'arcticons:nonius-alt';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nonocross */
     case Nonocross = 'arcticons:nonocross';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nonogram */
     case Nonogram = 'arcticons:nonogram';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nonogram-alt */
+    case NonogramAlt = 'arcticons:nonogram-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nonton-anime */
     case NontonAnime = 'arcticons:nonton-anime';
@@ -30475,8 +31453,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nothing-camera */
     case NothingCamera = 'arcticons:nothing-camera';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nothing-dot-hub */
+    case NothingDotHub = 'arcticons:nothing-dot-hub';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nothing-gallery */
     case NothingGallery = 'arcticons:nothing-gallery';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nothing-glyph */
+    case NothingGlyph = 'arcticons:nothing-glyph';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nothing-icon-pack */
     case NothingIconPack = 'arcticons:nothing-icon-pack';
@@ -30513,6 +31497,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:noti */
     case Noti = 'arcticons:noti';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:notifiarr */
+    case Notifiarr = 'arcticons:notifiarr';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:notification-dictionary */
     case NotificationDictionary = 'arcticons:notification-dictionary';
@@ -30691,6 +31678,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:novelworld */
     case Novelworld = 'arcticons:novelworld';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:novig */
+    case Novig = 'arcticons:novig';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:novolumeslider */
     case Novolumeslider = 'arcticons:novolumeslider';
 
@@ -30822,6 +31812,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nudge-card */
     case NudgeCard = 'arcticons:nudge-card';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nuget */
+    case Nuget = 'arcticons:nuget';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nuinvest */
     case Nuinvest = 'arcticons:nuinvest';
@@ -30988,6 +31981,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nzz */
     case Nzz = 'arcticons:nzz';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:nzz-e-paper */
+    case NzzEPaper = 'arcticons:nzz-e-paper';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:o-boticario */
     case OBoticario = 'arcticons:o-boticario';
 
@@ -31008,6 +32004,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:oasth-bus */
     case OasthBus = 'arcticons:oasth-bus';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:oauth2-proxy */
+    case Oauth2Proxy = 'arcticons:oauth2-proxy';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:obb */
     case Obb = 'arcticons:obb';
@@ -31246,6 +32245,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:okolightmeter */
     case Okolightmeter = 'arcticons:okolightmeter';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:oksigenia */
+    case Oksigenia = 'arcticons:oksigenia';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:okta-verify */
     case OktaVerify = 'arcticons:okta-verify';
 
@@ -31405,6 +32407,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:one-second-diary */
     case OneSecondDiary = 'arcticons:one-second-diary';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:one-tap-away */
+    case OneTapAway = 'arcticons:one-tap-away';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:one-ui-icon-pack */
     case OneUiIconPack = 'arcticons:one-ui-icon-pack';
 
@@ -31437,6 +32442,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:oned */
     case Oned = 'arcticons:oned';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:onedot */
+    case Onedot = 'arcticons:onedot';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:onefootball */
     case Onefootball = 'arcticons:onefootball';
@@ -31522,6 +32530,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:onlyfans */
     case Onlyfans = 'arcticons:onlyfans';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:onlyoffice */
+    case Onlyoffice = 'arcticons:onlyoffice';
+
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
      * @see https://icones.js.org/collection/arcticons?icon=arcticons:onlyoffice-documents
@@ -31551,6 +32562,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ooniprobe */
     case Ooniprobe = 'arcticons:ooniprobe';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ooono */
+    case Ooono = 'arcticons:ooono';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:oopz */
     case Oopz = 'arcticons:oopz';
@@ -31591,6 +32605,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:open-note */
     case OpenNote = 'arcticons:open-note';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:open-streaming-platform */
+    case OpenStreamingPlatform = 'arcticons:open-streaming-platform';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:open-video-editor */
     case OpenVideoEditor = 'arcticons:open-video-editor';
 
@@ -31630,6 +32647,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opencloud */
     case Opencloud = 'arcticons:opencloud';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opencode */
+    case Opencode = 'arcticons:opencode';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opencomicvine */
     case Opencomicvine = 'arcticons:opencomicvine';
 
@@ -31638,6 +32658,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opencontacts */
     case Opencontacts = 'arcticons:opencontacts';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opencv */
+    case Opencv = 'arcticons:opencv';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opencvmanager */
     case Opencvmanager = 'arcticons:opencvmanager';
@@ -31683,6 +32706,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:openmaps */
     case Openmaps = 'arcticons:openmaps';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:openmediavault */
+    case Openmediavault = 'arcticons:openmediavault';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:openmensa */
     case Openmensa = 'arcticons:openmensa';
@@ -31738,8 +32764,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:openstop */
     case Openstop = 'arcticons:openstop';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:openstreetmap */
+    case Openstreetmap = 'arcticons:openstreetmap';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opensudoku */
     case Opensudoku = 'arcticons:opensudoku';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opensuse */
+    case Opensuse = 'arcticons:opensuse';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opensuse-leap */
     case OpensuseLeap = 'arcticons:opensuse-leap';
@@ -31770,6 +32802,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opentodolist */
     case Opentodolist = 'arcticons:opentodolist';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opentofu */
+    case Opentofu = 'arcticons:opentofu';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opentopomap */
     case Opentopomap = 'arcticons:opentopomap';
@@ -31816,6 +32851,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:openwrt-manager */
     case OpenwrtManager = 'arcticons:openwrt-manager';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:openzfs */
+    case Openzfs = 'arcticons:openzfs';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opera */
     case Opera = 'arcticons:opera';
 
@@ -31845,6 +32883,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opn2-midi-player */
     case Opn2MidiPlayer = 'arcticons:opn2-midi-player';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opnsense */
+    case Opnsense = 'arcticons:opnsense';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:opnsense-alt */
+    case OpnsenseAlt = 'arcticons:opnsense-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:oppo-community */
     case OppoCommunity = 'arcticons:oppo-community';
@@ -31927,6 +32971,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:oreilly */
     case Oreilly = 'arcticons:oreilly';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:orell-fussli */
+    case OrellFussli = 'arcticons:orell-fussli';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:orf-teletext */
     case OrfTeletext = 'arcticons:orf-teletext';
 
@@ -31935,6 +32982,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:organicmaps */
     case Organicmaps = 'arcticons:organicmaps';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:organizr */
+    case Organizr = 'arcticons:organizr';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:organizze */
     case Organizze = 'arcticons:organizze';
@@ -32278,6 +33328,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:packlist */
     case Packlist = 'arcticons:packlist';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:packmate */
+    case Packmate = 'arcticons:packmate';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pacman */
     case Pacman = 'arcticons:pacman';
 
@@ -32452,6 +33505,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:paper-loop */
     case PaperLoop = 'arcticons:paper-loop';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:paper-loop-2 */
+    case PaperLoop_2 = 'arcticons:paper-loop-2';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:paperkarma */
     case Paperkarma = 'arcticons:paperkarma';
 
@@ -32463,6 +33519,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:paperless */
     case Paperless = 'arcticons:paperless';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:paperless-ngx */
+    case PaperlessNgx = 'arcticons:paperless-ngx';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:paperless-ngx-uploader */
     case PaperlessNgxUploader = 'arcticons:paperless-ngx-uploader';
@@ -32605,6 +33664,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:part-time-ufo */
     case PartTimeUfo = 'arcticons:part-time-ufo';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:particle-news */
+    case ParticleNews = 'arcticons:particle-news';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:partiful */
     case Partiful = 'arcticons:partiful';
 
@@ -32676,6 +33738,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pastebin */
     case Pastebin = 'arcticons:pastebin';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:path */
+    case Path = 'arcticons:path';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:path-to-nowhere */
     case PathToNowhere = 'arcticons:path-to-nowhere';
@@ -32950,6 +34015,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:peercoin */
     case Peercoin = 'arcticons:peercoin';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:peergos */
+    case Peergos = 'arcticons:peergos';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:peertube */
     case Peertube = 'arcticons:peertube';
 
@@ -32961,6 +34029,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:peggleclassic */
     case Peggleclassic = 'arcticons:peggleclassic';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:peglin */
+    case Peglin = 'arcticons:peglin';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pelisbox */
     case Pelisbox = 'arcticons:pelisbox';
@@ -32985,6 +34056,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:penny */
     case Penny = 'arcticons:penny';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:penpot */
+    case Penpot = 'arcticons:penpot';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pensum */
+    case Pensum = 'arcticons:pensum';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pentagram */
     case Pentagram = 'arcticons:pentagram';
@@ -33205,6 +34282,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:phira */
     case Phira = 'arcticons:phira';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:phitron */
+    case Phitron = 'arcticons:phitron';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:phocid */
     case Phocid = 'arcticons:phocid';
 
@@ -33391,8 +34471,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pi-browser */
     case PiBrowser = 'arcticons:pi-browser';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pi-hole */
+    case PiHole = 'arcticons:pi-hole';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pi-hole-connect */
     case PiHoleConnect = 'arcticons:pi-hole-connect';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pia-vpn */
+    case PiaVpn = 'arcticons:pia-vpn';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:piano */
     case Piano = 'arcticons:piano';
@@ -33432,6 +34518,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:picnic */
     case Picnic = 'arcticons:picnic';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pico-8 */
+    case Pico_8 = 'arcticons:pico-8';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:picooc */
     case Picooc = 'arcticons:picooc';
@@ -33480,6 +34569,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pikminbloom */
     case Pikminbloom = 'arcticons:pikminbloom';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pikpak */
+    case Pikpak = 'arcticons:pikpak';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pilfershush-jammer */
     case PilfershushJammer = 'arcticons:pilfershush-jammer';
@@ -33561,6 +34653,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pivo */
     case Pivo = 'arcticons:pivo';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:piwigo */
+    case Piwigo = 'arcticons:piwigo';
 
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
@@ -33645,6 +34740,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pixeldungeon */
     case Pixeldungeon = 'arcticons:pixeldungeon';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pixelfed */
+    case Pixelfed = 'arcticons:pixelfed';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pixelfed-alt */
+    case PixelfedAlt = 'arcticons:pixelfed-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pixelify-gphotos */
     case PixelifyGphotos = 'arcticons:pixelify-gphotos';
@@ -33799,11 +34900,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:plattino */
     case Plattino = 'arcticons:plattino';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:plausible */
+    case Plausible = 'arcticons:plausible';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:play-deals */
     case PlayDeals = 'arcticons:play-deals';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:play-integrity-api-checker */
     case PlayIntegrityApiChecker = 'arcticons:play-integrity-api-checker';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:play-maker */
+    case PlayMaker = 'arcticons:play-maker';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:play-now */
     case PlayNow = 'arcticons:play-now';
@@ -33982,6 +35089,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pocket-fm */
     case PocketFm = 'arcticons:pocket-fm';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pocket-id */
+    case PocketId = 'arcticons:pocket-id';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pocket-league-of-legends */
     case PocketLeagueOfLegends = 'arcticons:pocket-league-of-legends';
 
@@ -34021,6 +35131,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pocketsign */
     case Pocketsign = 'arcticons:pocketsign';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pockettube */
+    case Pockettube = 'arcticons:pockettube';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:poco-community */
     case PocoCommunity = 'arcticons:poco-community';
 
@@ -34053,6 +35166,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:podlisten */
     case Podlisten = 'arcticons:podlisten';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:podman */
+    case Podman = 'arcticons:podman';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:podslink */
+    case Podslink = 'arcticons:podslink';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:podverse */
     case Podverse = 'arcticons:podverse';
@@ -34255,6 +35374,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:poppy-hills */
     case PoppyHills = 'arcticons:poppy-hills';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:portainer */
+    case Portainer = 'arcticons:portainer';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:portaphone */
     case Portaphone = 'arcticons:portaphone';
 
@@ -34309,6 +35431,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:postfinance */
     case Postfinance = 'arcticons:postfinance';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:postgresql */
+    case Postgresql = 'arcticons:postgresql';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:postid */
     case Postid = 'arcticons:postid';
 
@@ -34329,6 +35454,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:posture-reminder */
     case PostureReminder = 'arcticons:posture-reminder';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:potable */
+    case Potable = 'arcticons:potable';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:poteau */
     case Poteau = 'arcticons:poteau';
@@ -34485,6 +35613,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:presto */
     case Presto = 'arcticons:presto';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:presto-alt */
+    case PrestoAlt = 'arcticons:presto-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pretend-youre-xyzzy */
     case PretendYoureXyzzy = 'arcticons:pretend-youre-xyzzy';
@@ -34705,6 +35836,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:prom */
     case Prom = 'arcticons:prom';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:prometheus */
+    case Prometheus = 'arcticons:prometheus';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:promocatalogues */
     case Promocatalogues = 'arcticons:promocatalogues';
 
@@ -34737,6 +35871,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:proshot */
     case Proshot = 'arcticons:proshot';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:prosody */
+    case Prosody = 'arcticons:prosody';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:proto */
     case Proto = 'arcticons:proto';
@@ -34795,6 +35932,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:provo-water */
     case ProvoWater = 'arcticons:provo-water';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:prowlarr */
+    case Prowlarr = 'arcticons:prowlarr';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:proxdroid */
     case Proxdroid = 'arcticons:proxdroid';
 
@@ -34803,6 +35943,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:proxima */
     case Proxima = 'arcticons:proxima';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:proxmox */
+    case Proxmox = 'arcticons:proxmox';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:proxmox-virtual-environment */
     case ProxmoxVirtualEnvironment = 'arcticons:proxmox-virtual-environment';
@@ -34903,6 +36046,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pubtran */
     case Pubtran = 'arcticons:pubtran';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:puffco */
+    case Puffco = 'arcticons:puffco';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:puffer */
     case Puffer = 'arcticons:puffer';
 
@@ -34920,6 +36066,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pulsar-plus */
     case PulsarPlus = 'arcticons:pulsar-plus';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pulsarr */
+    case Pulsarr = 'arcticons:pulsarr';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:pulsatrix */
     case Pulsatrix = 'arcticons:pulsatrix';
@@ -35068,13 +36217,13 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:qbitconnect */
     case Qbitconnect = 'arcticons:qbitconnect';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:qbittorrent */
+    case Qbittorrent = 'arcticons:qbittorrent';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:qbittorrent-manager */
     case QbittorrentManager = 'arcticons:qbittorrent-manager';
 
-    /**
-     * @deprecated Iconify removed this icon from the set but still serves it.
-     * @see https://icones.js.org/collection/arcticons?icon=arcticons:qbittorrent-remote
-     */
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:qbittorrent-remote */
     case QbittorrentRemote = 'arcticons:qbittorrent-remote';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:qcc */
@@ -35100,6 +36249,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:qidian-reader */
     case QidianReader = 'arcticons:qidian-reader';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:qimao-free-novel */
+    case QimaoFreeNovel = 'arcticons:qimao-free-novel';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:qiwi */
     case Qiwi = 'arcticons:qiwi';
@@ -35221,6 +36373,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:queens */
     case Queens = 'arcticons:queens';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:quelproduit */
+    case Quelproduit = 'arcticons:quelproduit';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:questionai */
     case Questionai = 'arcticons:questionai';
 
@@ -35262,6 +36417,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:quick-share */
     case QuickShare = 'arcticons:quick-share';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:quickbuds */
+    case Quickbuds = 'arcticons:quickbuds';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:quickcollage */
     case Quickcollage = 'arcticons:quickcollage';
@@ -35419,6 +36577,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rabbitescape */
     case Rabbitescape = 'arcticons:rabbitescape';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rabbitmq */
+    case Rabbitmq = 'arcticons:rabbitmq';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rabble-cachebook */
     case RabbleCachebook = 'arcticons:rabble-cachebook';
 
@@ -35449,11 +36610,20 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:radarbot */
     case Radarbot = 'arcticons:radarbot';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:radarr */
+    case Radarr = 'arcticons:radarr';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:radarr-alt */
+    case RadarrAlt = 'arcticons:radarr-alt';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:radarscope */
     case Radarscope = 'arcticons:radarscope';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:radiant-defense */
     case RadiantDefense = 'arcticons:radiant-defense';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:radicale */
+    case Radicale = 'arcticons:radicale';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:radiko */
     case Radiko = 'arcticons:radiko';
@@ -35520,6 +36690,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rail-planner */
     case RailPlanner = 'arcticons:rail-planner';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:railway-12306 */
+    case Railway_12306 = 'arcticons:railway-12306';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:railways-uz */
     case RailwaysUz = 'arcticons:railways-uz';
@@ -35632,6 +36805,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rakuten-recipe */
     case RakutenRecipe = 'arcticons:rakuten-recipe';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rakuten-room */
+    case RakutenRoom = 'arcticons:rakuten-room';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rakuten-sps */
     case RakutenSps = 'arcticons:rakuten-sps';
 
@@ -35653,6 +36829,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ramuchan */
     case Ramuchan = 'arcticons:ramuchan';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rancher */
+    case Rancher = 'arcticons:rancher';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:randochat */
     case Randochat = 'arcticons:randochat';
 
@@ -35670,6 +36849,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rank-my-favs */
     case RankMyFavs = 'arcticons:rank-my-favs';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rapid-pass */
+    case RapidPass = 'arcticons:rapid-pass';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rapido */
     case Rapido = 'arcticons:rapido';
@@ -35770,6 +36952,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:read-you */
     case ReadYou = 'arcticons:read-you';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:readarr */
+    case Readarr = 'arcticons:readarr';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:readawrite */
     case Readawrite = 'arcticons:readawrite';
 
@@ -35799,6 +36984,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ready-for */
     case ReadyFor = 'arcticons:ready-for';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:real */
+    case Real = 'arcticons:real';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:real-drum */
     case RealDrum = 'arcticons:real-drum';
@@ -35850,6 +37038,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:reburger */
     case Reburger = 'arcticons:reburger';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rebuy */
+    case Rebuy = 'arcticons:rebuy';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rec-room */
     case RecRoom = 'arcticons:rec-room';
@@ -35953,6 +37144,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rediffmail */
     case Rediffmail = 'arcticons:rediffmail';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:redis */
+    case Redis = 'arcticons:redis';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:redlib */
+    case Redlib = 'arcticons:redlib';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:redmoi */
     case Redmoi = 'arcticons:redmoi';
 
@@ -35964,6 +37161,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:redotpay */
     case Redotpay = 'arcticons:redotpay';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:redox-os */
+    case RedoxOs = 'arcticons:redox-os';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:redreader-alpha */
     case RedreaderAlpha = 'arcticons:redreader-alpha';
@@ -36024,6 +37224,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:regex */
     case Regex = 'arcticons:regex';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:regex-crossword-alt */
+    case RegexCrosswordAlt = 'arcticons:regex-crossword-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:regexcrossword */
     case Regexcrossword = 'arcticons:regexcrossword';
@@ -36268,6 +37471,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rethinkdns */
     case Rethinkdns = 'arcticons:rethinkdns';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:retone */
+    case Retone = 'arcticons:retone';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:retouche-photo */
     case RetouchePhoto = 'arcticons:retouche-photo';
 
@@ -36315,6 +37521,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:reuters */
     case Reuters = 'arcticons:reuters';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rev */
+    case Rev = 'arcticons:rev';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:revanced-extended */
     case RevancedExtended = 'arcticons:revanced-extended';
@@ -36448,6 +37657,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ringcentral */
     case Ringcentral = 'arcticons:ringcentral';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ringconn */
+    case Ringconn = 'arcticons:ringconn';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ringdroid */
     case Ringdroid = 'arcticons:ringdroid';
 
@@ -36459,6 +37671,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ringtone-maker */
     case RingtoneMaker = 'arcticons:ringtone-maker';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rio */
+    case Rio = 'arcticons:rio';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:riot */
     case Riot = 'arcticons:riot';
@@ -36565,6 +37780,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:robotfindskitten-alt */
     case RobotfindskittenAlt = 'arcticons:robotfindskitten-alt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rocinante */
+    case Rocinante = 'arcticons:rocinante';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rock-identifier */
     case RockIdentifier = 'arcticons:rock-identifier';
 
@@ -36625,6 +37843,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ronin-wallet */
     case RoninWallet = 'arcticons:ronin-wallet';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rool */
+    case Rool = 'arcticons:rool';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:roole-map */
     case RooleMap = 'arcticons:roole-map';
 
@@ -36633,6 +37854,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:roomsort */
     case Roomsort = 'arcticons:roomsort';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:roost */
+    case Roost = 'arcticons:roost';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:root-checker-basic */
     case RootCheckerBasic = 'arcticons:root-checker-basic';
@@ -36681,6 +37905,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:round-sync */
     case RoundSync = 'arcticons:round-sync';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:roundcube */
+    case Roundcube = 'arcticons:roundcube';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:routematic */
     case Routematic = 'arcticons:routematic';
@@ -36762,6 +37989,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rss */
     case Rss = 'arcticons:rss';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rss-bridge */
+    case RssBridge = 'arcticons:rss-bridge';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rssreader */
     case Rssreader = 'arcticons:rssreader';
@@ -36867,6 +38097,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rustdesk */
     case Rustdesk = 'arcticons:rustdesk';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rustdesk-alt */
+    case RustdeskAlt = 'arcticons:rustdesk-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:rusted-warfare */
     case RustedWarfare = 'arcticons:rusted-warfare';
@@ -37059,6 +38292,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sams-club */
     case SamsClub = 'arcticons:sams-club';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:samsclub */
+    case Samsclub = 'arcticons:samsclub';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:samsung-321 */
     case Samsung_321 = 'arcticons:samsung-321';
@@ -37396,8 +38632,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sc-mobile */
     case ScMobile = 'arcticons:sc-mobile';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:scala */
+    case Scala = 'arcticons:scala';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:scalable */
     case Scalable = 'arcticons:scalable';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:scalingo */
+    case Scalingo = 'arcticons:scalingo';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:scam-shield */
     case ScamShield = 'arcticons:scam-shield';
@@ -37507,6 +38749,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:score-sheets */
     case ScoreSheets = 'arcticons:score-sheets';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:score-table-tennis */
+    case ScoreTableTennis = 'arcticons:score-table-tennis';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:scoreboard */
     case Scoreboard = 'arcticons:scoreboard';
 
@@ -37515,6 +38760,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:scotiabank */
     case Scotiabank = 'arcticons:scotiabank';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:scottish-power */
+    case ScottishPower = 'arcticons:scottish-power';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:scoupy */
     case Scoupy = 'arcticons:scoupy';
@@ -37585,6 +38833,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:screeps */
     case Screeps = 'arcticons:screeps';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:screw-jam */
+    case ScrewJam = 'arcticons:screw-jam';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:screwfix */
     case Screwfix = 'arcticons:screwfix';
 
@@ -37648,6 +38899,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:searchbar-ex */
     case SearchbarEx = 'arcticons:searchbar-ex';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:searxng */
+    case Searxng = 'arcticons:searxng';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:seasoncalendar */
     case Seasoncalendar = 'arcticons:seasoncalendar';
 
@@ -37656,6 +38910,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:seats */
     case Seats = 'arcticons:seats';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:secanda */
+    case Secanda = 'arcticons:secanda';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:secom-safety-check-report */
     case SecomSafetyCheckReport = 'arcticons:secom-safety-check-report';
@@ -37807,6 +39064,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:send-files-to-tv */
     case SendFilesToTv = 'arcticons:send-files-to-tv';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sendgrid */
+    case Sendgrid = 'arcticons:sendgrid';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sendit */
     case Sendit = 'arcticons:sendit';
 
@@ -37897,6 +39157,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:seriesguide-x */
     case SeriesguideX = 'arcticons:seriesguide-x';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:servarr */
+    case Servarr = 'arcticons:servarr';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:serveit */
     case Serveit = 'arcticons:serveit';
 
@@ -37978,8 +39241,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sf-cinema */
     case SfCinema = 'arcticons:sf-cinema';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sf-express */
+    case SfExpress = 'arcticons:sf-express';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sfgo */
     case Sfgo = 'arcticons:sfgo';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sftpgo */
+    case Sftpgo = 'arcticons:sftpgo';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sg */
     case Sg = 'arcticons:sg';
@@ -38161,6 +39430,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shihuo */
     case Shihuo = 'arcticons:shihuo';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shijima */
+    case Shijima = 'arcticons:shijima';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shimeji */
     case Shimeji = 'arcticons:shimeji';
 
@@ -38188,6 +39460,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shizuku */
     case Shizuku = 'arcticons:shizuku';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shizuoka-yaizu-shinkin-bank */
+    case ShizuokaYaizuShinkinBank = 'arcticons:shizuoka-yaizu-shinkin-bank';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shizustore */
+    case Shizustore = 'arcticons:shizustore';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shizutools */
     case Shizutools = 'arcticons:shizutools';
 
@@ -38196,6 +39474,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shkolo */
     case Shkolo = 'arcticons:shkolo';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shlink */
+    case Shlink = 'arcticons:shlink';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shmuapp */
     case Shmuapp = 'arcticons:shmuapp';
@@ -38307,6 +39588,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shshow */
     case Shshow = 'arcticons:shshow';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shttps */
+    case Shttps = 'arcticons:shttps';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:shuffles */
     case Shuffles = 'arcticons:shuffles';
@@ -38535,6 +39819,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:simplex */
     case Simplex = 'arcticons:simplex';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:simplex-chat */
+    case SimplexChat = 'arcticons:simplex-chat';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:simplicon */
     case Simplicon = 'arcticons:simplicon';
@@ -38830,8 +40117,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:slackware */
     case Slackware = 'arcticons:slackware';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:slate */
+    case Slate = 'arcticons:slate';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:slay-the-spire */
     case SlayTheSpire = 'arcticons:slay-the-spire';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:slay-the-spire-2 */
+    case SlayTheSpire_2 = 'arcticons:slay-the-spire-2';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sleep-sounds */
     case SleepSounds = 'arcticons:sleep-sounds';
@@ -39049,6 +40342,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:smartq */
     case Smartq = 'arcticons:smartq';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:smartrss */
+    case Smartrss = 'arcticons:smartrss';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:smartscan */
     case Smartscan = 'arcticons:smartscan';
 
@@ -39160,6 +40456,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:smzdm */
     case Smzdm = 'arcticons:smzdm';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snabbit */
+    case Snabbit = 'arcticons:snabbit';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snack-bar */
     case SnackBar = 'arcticons:snack-bar';
 
@@ -39205,6 +40504,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snapenhance */
     case Snapenhance = 'arcticons:snapenhance';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snapfade */
+    case Snapfade = 'arcticons:snapfade';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snapmaker */
+    case Snapmaker = 'arcticons:snapmaker';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snapmint */
     case Snapmint = 'arcticons:snapmint';
 
@@ -39219,6 +40524,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snapseed */
     case Snapseed = 'arcticons:snapseed';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snapshot */
+    case Snapshot = 'arcticons:snapshot';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:snaptick */
     case Snaptick = 'arcticons:snaptick';
@@ -39310,11 +40618,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:social-gamebox */
     case SocialGamebox = 'arcticons:social-gamebox';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:socialhome */
+    case Socialhome = 'arcticons:socialhome';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:socitgnrale */
     case Socitgnrale = 'arcticons:socitgnrale';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sock8 */
     case Sock8 = 'arcticons:sock8';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:socket-io */
+    case SocketIo = 'arcticons:socket-io';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:socratic */
     case Socratic = 'arcticons:socratic';
@@ -39366,6 +40680,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sokxay-plus */
     case SokxayPlus = 'arcticons:sokxay-plus';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sol-pay */
+    case SolPay = 'arcticons:sol-pay';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:solar-manager */
     case SolarManager = 'arcticons:solar-manager';
@@ -39438,6 +40755,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:somtoday */
     case Somtoday = 'arcticons:somtoday';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sonarr */
+    case Sonarr = 'arcticons:sonarr';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:songkick */
     case Songkick = 'arcticons:songkick';
@@ -39609,6 +40929,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:source-engine */
     case SourceEngine = 'arcticons:source-engine';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sourcenext-supersecurity */
+    case SourcenextSupersecurity = 'arcticons:sourcenext-supersecurity';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:south-park-phone-destroyer */
     case SouthParkPhoneDestroyer = 'arcticons:south-park-phone-destroyer';
@@ -39871,6 +41194,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:spooks */
     case Spooks = 'arcticons:spooks';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:spoon */
+    case Spoon = 'arcticons:spoon';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sporcle */
     case Sporcle = 'arcticons:sporcle';
 
@@ -39972,6 +41298,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sq4you */
     case Sq4you = 'arcticons:sq4you';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sqlite */
+    case Sqlite = 'arcticons:sqlite';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sqlite-editor */
     case SqliteEditor = 'arcticons:sqlite-editor';
@@ -40102,16 +41431,22 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stagecoach */
     case Stagecoach = 'arcticons:stagecoach';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stalwart-mail */
+    case StalwartMail = 'arcticons:stalwart-mail';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:standard-notes */
+    case StandardNotes = 'arcticons:standard-notes';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:standard-notes-alt */
+    case StandardNotesAlt = 'arcticons:standard-notes-alt';
+
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
      * @see https://icones.js.org/collection/arcticons?icon=arcticons:standardnotes
      */
     case Standardnotes = 'arcticons:standardnotes';
 
-    /**
-     * @deprecated Iconify removed this icon from the set but still serves it.
-     * @see https://icones.js.org/collection/arcticons?icon=arcticons:standardnotes-alt
-     */
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:standardnotes-alt */
     case StandardnotesAlt = 'arcticons:standardnotes-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:standby-mode-pro */
@@ -40200,6 +41535,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:starz */
     case Starz = 'arcticons:starz';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stash */
+    case Stash = 'arcticons:stash';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:state-connect-traffic-control */
     case StateConnectTrafficControl = 'arcticons:state-connect-traffic-control';
@@ -40327,8 +41665,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stid */
     case Stid = 'arcticons:stid';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stimuler */
+    case Stimuler = 'arcticons:stimuler';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stingle */
     case Stingle = 'arcticons:stingle';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stirling-pdf */
+    case StirlingPdf = 'arcticons:stirling-pdf';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stirnraten */
     case Stirnraten = 'arcticons:stirnraten';
@@ -40429,6 +41773,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:strava */
     case Strava = 'arcticons:strava';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:strawberry */
+    case Strawberry = 'arcticons:strawberry';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stream-pi-client */
     case StreamPiClient = 'arcticons:stream-pi-client';
 
@@ -40483,6 +41830,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:strong */
     case Strong = 'arcticons:strong';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stronger */
+    case Stronger = 'arcticons:stronger';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:stronglifts */
     case Stronglifts = 'arcticons:stronglifts';
 
@@ -40521,6 +41871,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:studo */
     case Studo = 'arcticons:studo';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:studocu */
+    case Studocu = 'arcticons:studocu';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:studygo */
     case Studygo = 'arcticons:studygo';
@@ -40630,6 +41983,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sudoku-alt */
     case SudokuAlt = 'arcticons:sudoku-alt';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sudoku-you */
+    case SudokuYou = 'arcticons:sudoku-you';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sudokufree */
     case Sudokufree = 'arcticons:sudokufree';
 
@@ -40656,6 +42012,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sughool */
     case Sughool = 'arcticons:sughool';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sugi-pharmacy */
+    case SugiPharmacy = 'arcticons:sugi-pharmacy';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sugoi-jikanwari */
     case SugoiJikanwari = 'arcticons:sugoi-jikanwari';
@@ -40738,6 +42097,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sunup */
     case Sunup = 'arcticons:sunup';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:suomi-fi */
+    case SuomiFi = 'arcticons:suomi-fi';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:super-backup */
     case SuperBackup = 'arcticons:super-backup';
 
@@ -40749,6 +42111,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:super-mario-64 */
     case SuperMario_64 = 'arcticons:super-mario-64';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:super-mario-bros-remastered */
+    case SuperMarioBrosRemastered = 'arcticons:super-mario-bros-remastered';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:super-mario-run */
     case SuperMarioRun = 'arcticons:super-mario-run';
@@ -40794,6 +42159,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:supermarket-management-simulator */
     case SupermarketManagementSimulator = 'arcticons:supermarket-management-simulator';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:supermarket-mandai */
+    case SupermarketMandai = 'arcticons:supermarket-mandai';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:supermemo */
     case Supermemo = 'arcticons:supermemo';
@@ -40879,6 +42247,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:suzuri */
     case Suzuri = 'arcticons:suzuri';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:svelte */
+    case Svelte = 'arcticons:svelte';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:sverigesradioplay */
     case Sverigesradioplay = 'arcticons:sverigesradioplay';
 
@@ -40942,6 +42313,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swi-plus */
     case SwiPlus = 'arcticons:swi-plus';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swica-benecura */
+    case SwicaBenecura = 'arcticons:swica-benecura';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swift-backup */
     case SwiftBackup = 'arcticons:swift-backup';
 
@@ -40950,6 +42324,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swiftkey */
     case Swiftkey = 'arcticons:swiftkey';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swiftslate */
+    case Swiftslate = 'arcticons:swiftslate';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swiggy */
     case Swiggy = 'arcticons:swiggy';
@@ -40989,6 +42366,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swissid */
     case Swissid = 'arcticons:swissid';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swissquote */
+    case Swissquote = 'arcticons:swissquote';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:swisstopo */
     case Swisstopo = 'arcticons:swisstopo';
@@ -41356,6 +42736,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tandem */
     case Tandem = 'arcticons:tandem';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tandoor-recipes */
+    case TandoorRecipes = 'arcticons:tandoor-recipes';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tangerine */
     case Tangerine = 'arcticons:tangerine';
 
@@ -41494,6 +42877,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tatilbudur */
     case Tatilbudur = 'arcticons:tatilbudur';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tautulli */
+    case Tautulli = 'arcticons:tautulli';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tautulli-remote */
     case TautulliRemote = 'arcticons:tautulli-remote';
 
@@ -41617,6 +43003,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:technical-support */
     case TechnicalSupport = 'arcticons:technical-support';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:technitium */
+    case Technitium = 'arcticons:technitium';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:technogym */
     case Technogym = 'arcticons:technogym';
 
@@ -41718,6 +43107,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tellurium */
     case Tellurium = 'arcticons:tellurium';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tellyscope */
+    case Tellyscope = 'arcticons:tellyscope';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tellyscope-1 */
+    case Tellyscope_1 = 'arcticons:tellyscope-1';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:telmex */
     case Telmex = 'arcticons:telmex';
@@ -41902,6 +43297,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tetris */
     case Tetris = 'arcticons:tetris';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:texslate */
+    case Texslate = 'arcticons:texslate';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:text-launcher */
     case TextLauncher = 'arcticons:text-launcher';
 
@@ -41925,6 +43323,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:textfairy */
     case Textfairy = 'arcticons:textfairy';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:textlog */
+    case Textlog = 'arcticons:textlog';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:textnow */
     case Textnow = 'arcticons:textnow';
@@ -42337,6 +43738,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tiddloid */
     case Tiddloid = 'arcticons:tiddloid';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tiddlywiki */
+    case Tiddlywiki = 'arcticons:tiddlywiki';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tides */
     case Tides = 'arcticons:tides';
 
@@ -42345,6 +43749,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tidypanel */
     case Tidypanel = 'arcticons:tidypanel';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tieba-lite */
+    case TiebaLite = 'arcticons:tieba-lite';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tiendamia */
     case Tiendamia = 'arcticons:tiendamia';
@@ -42526,6 +43933,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tiny-room */
     case TinyRoom = 'arcticons:tiny-room';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tiny-tiny-rss */
+    case TinyTinyRss = 'arcticons:tiny-tiny-rss';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tinybit */
     case Tinybit = 'arcticons:tinybit';
 
@@ -42538,10 +43948,7 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tinyscanner */
     case Tinyscanner = 'arcticons:tinyscanner';
 
-    /**
-     * @deprecated Iconify removed this icon from the set but still serves it.
-     * @see https://icones.js.org/collection/arcticons?icon=arcticons:tinytinyrss
-     */
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tinytinyrss */
     case Tinytinyrss = 'arcticons:tinytinyrss';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tinytraveltracker */
@@ -42606,6 +44013,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tltsimply */
     case Tltsimply = 'arcticons:tltsimply';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tmall */
+    case Tmall = 'arcticons:tmall';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tmd-forecast */
     case TmdForecast = 'arcticons:tmd-forecast';
@@ -42727,6 +44137,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tokenpocket */
     case Tokenpocket = 'arcticons:tokenpocket';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tokio */
+    case Tokio = 'arcticons:tokio';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tokodon */
     case Tokodon = 'arcticons:tokodon';
 
@@ -42790,6 +44203,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:toneprint */
     case Toneprint = 'arcticons:toneprint';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tongcheng-travel */
+    case TongchengTravel = 'arcticons:tongcheng-travel';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tonghuashun */
+    case Tonghuashun = 'arcticons:tonghuashun';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tonhub */
     case Tonhub = 'arcticons:tonhub';
 
@@ -42849,6 +44268,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:toqla */
     case Toqla = 'arcticons:toqla';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tor-browser */
+    case TorBrowser = 'arcticons:tor-browser';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tor-browser-alpha */
     case TorBrowserAlpha = 'arcticons:tor-browser-alpha';
@@ -42910,6 +44332,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tortoise */
     case Tortoise = 'arcticons:tortoise';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:torumiru */
+    case Torumiru = 'arcticons:torumiru';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tos-dr */
     case TosDr = 'arcticons:tos-dr';
 
@@ -42960,6 +44385,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:totemo */
     case Totemo = 'arcticons:totemo';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:touch-portal */
+    case TouchPortal = 'arcticons:touch-portal';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:touch-protector */
     case TouchProtector = 'arcticons:touch-protector';
@@ -43096,6 +44524,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tractor */
     case Tractor = 'arcticons:tractor';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tradeinn */
+    case Tradeinn = 'arcticons:tradeinn';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:trademe */
     case Trademe = 'arcticons:trademe';
 
@@ -43119,6 +44550,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:traditional-t9 */
     case TraditionalT9 = 'arcticons:traditional-t9';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:traefik */
+    case Traefik = 'arcticons:traefik';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:traefik-mesh */
+    case TraefikMesh = 'arcticons:traefik-mesh';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:traffic-light */
     case TrafficLight = 'arcticons:traffic-light';
@@ -43164,6 +44601,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:training-peaks */
     case TrainingPeaks = 'arcticons:training-peaks';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:trainkothai */
+    case Trainkothai = 'arcticons:trainkothai';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:trainline */
     case Trainline = 'arcticons:trainline';
@@ -43312,6 +44752,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:trendyol */
     case Trendyol = 'arcticons:trendyol';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:trenes-argentinos */
+    case TrenesArgentinos = 'arcticons:trenes-argentinos';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:trenit */
     case Trenit = 'arcticons:trenit';
 
@@ -43338,6 +44781,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tribit */
     case Tribit = 'arcticons:tribit';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:trickcal-chibi-go */
+    case TrickcalChibiGo = 'arcticons:trickcal-chibi-go';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tricount */
     case Tricount = 'arcticons:tricount';
@@ -43452,6 +44898,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:truemoney-biz-connect */
     case TruemoneyBizConnect = 'arcticons:truemoney-biz-connect';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:truenas-core */
+    case TruenasCore = 'arcticons:truenas-core';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:truevisions */
     case Truevisions = 'arcticons:truevisions';
@@ -43780,6 +45229,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tvtime */
     case Tvtime = 'arcticons:tvtime';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:tweakers */
+    case Tweakers = 'arcticons:tweakers';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:twenty */
     case Twenty = 'arcticons:twenty';
 
@@ -43933,6 +45385,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ubs-banking */
     case UbsBanking = 'arcticons:ubs-banking';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ubs-mobilepass */
+    case UbsMobilepass = 'arcticons:ubs-mobilepass';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ubs-my-hub */
+    case UbsMyHub = 'arcticons:ubs-my-hub';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ubuntu */
     case Ubuntu = 'arcticons:ubuntu';
 
@@ -43953,6 +45411,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uchealth */
     case Uchealth = 'arcticons:uchealth';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ucll */
+    case Ucll = 'arcticons:ucll';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uco-mbanking-plus */
     case UcoMbankingPlus = 'arcticons:uco-mbanking-plus';
@@ -44056,6 +45517,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ultralink */
     case Ultralink = 'arcticons:ultralink';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ultrapool */
+    case Ultrapool = 'arcticons:ultrapool';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ultrasonic */
     case Ultrasonic = 'arcticons:ultrasonic';
 
@@ -44097,6 +45561,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:unblock-jam */
     case UnblockJam = 'arcticons:unblock-jam';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:unbound */
+    case Unbound = 'arcticons:unbound';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:unchained */
     case Unchained = 'arcticons:unchained';
@@ -44145,6 +45612,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:unifiednlp */
     case Unifiednlp = 'arcticons:unifiednlp';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uniflow-online */
+    case UniflowOnline = 'arcticons:uniflow-online';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:unimainz */
     case Unimainz = 'arcticons:unimainz';
@@ -44211,6 +45681,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:univlorraine */
     case Univlorraine = 'arcticons:univlorraine';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:unix */
+    case Unix = 'arcticons:unix';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:unlauncher */
     case Unlauncher = 'arcticons:unlauncher';
@@ -44320,6 +45793,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uplive */
     case Uplive = 'arcticons:uplive';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:upload-labs */
+    case UploadLabs = 'arcticons:upload-labs';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:upload-simulator-2 */
+    case UploadSimulator_2 = 'arcticons:upload-simulator-2';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uploadgram */
     case Uploadgram = 'arcticons:uploadgram';
 
@@ -44352,6 +45831,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:upstox */
     case Upstox = 'arcticons:upstox';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uptime-kuma */
+    case UptimeKuma = 'arcticons:uptime-kuma';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uptimerobot */
     case Uptimerobot = 'arcticons:uptimerobot';
@@ -44476,6 +45958,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uts */
     case Uts = 'arcticons:uts';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uu-bus */
+    case UuBus = 'arcticons:uu-bus';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:uuid0xfd6fscanner */
     case Uuid0xfd6fscanner = 'arcticons:uuid0xfd6fscanner';
 
@@ -44508,6 +45993,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:v-coloring */
     case VColoring = 'arcticons:v-coloring';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:v-lang */
+    case VLang = 'arcticons:v-lang';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:v-launcher */
     case VLauncher = 'arcticons:v-launcher';
@@ -44548,8 +46036,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vale-bonus */
     case ValeBonus = 'arcticons:vale-bonus';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:valenced-manager */
+    case ValencedManager = 'arcticons:valenced-manager';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:valetudocompanion */
     case Valetudocompanion = 'arcticons:valetudocompanion';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:valkey */
+    case Valkey = 'arcticons:valkey';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:valkyrie-connect */
     case ValkyrieConnect = 'arcticons:valkyrie-connect';
@@ -44622,6 +46116,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vattenfall */
     case Vattenfall = 'arcticons:vattenfall';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vaultwarden */
+    case Vaultwarden = 'arcticons:vaultwarden';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vaulty */
     case Vaulty = 'arcticons:vaulty';
@@ -44722,11 +46219,17 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:verbs */
     case Verbs = 'arcticons:verbs';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vercel */
+    case Vercel = 'arcticons:vercel';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:verge */
     case Verge = 'arcticons:verge';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vergiftungsunfaelle-bei-kindern */
     case VergiftungsunfaelleBeiKindern = 'arcticons:vergiftungsunfaelle-bei-kindern';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:verified-apps */
+    case VerifiedApps = 'arcticons:verified-apps';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:verifit */
     case Verifit = 'arcticons:verifit';
@@ -44743,6 +46246,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:verkehr-nrw */
     case VerkehrNrw = 'arcticons:verkehr-nrw';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vern */
+    case Vern = 'arcticons:vern';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vernet */
     case Vernet = 'arcticons:vernet';
 
@@ -44751,6 +46257,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:versta */
     case Versta = 'arcticons:versta';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:versus */
+    case Versus = 'arcticons:versus';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vertical-life */
     case VerticalLife = 'arcticons:vertical-life';
@@ -44847,6 +46356,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vicare */
     case Vicare = 'arcticons:vicare';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:victoria-launcher */
+    case VictoriaLauncher = 'arcticons:victoria-launcher';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:victory-plus */
     case VictoryPlus = 'arcticons:victory-plus';
@@ -45256,6 +46768,12 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vocaloid-collection */
     case VocaloidCollection = 'arcticons:vocaloid-collection';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vodafone-m-pesa */
+    case VodafoneMPesa = 'arcticons:vodafone-m-pesa';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vodafone-mytone */
+    case VodafoneMytone = 'arcticons:vodafone-mytone';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vodafonepay */
     case Vodafonepay = 'arcticons:vodafonepay';
 
@@ -45282,6 +46800,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:voicemod-controller */
     case VoicemodController = 'arcticons:voicemod-controller';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:void-linux */
+    case VoidLinux = 'arcticons:void-linux';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:void-linux-alt */
+    case VoidLinuxAlt = 'arcticons:void-linux-alt';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:voidpet-garden */
     case VoidpetGarden = 'arcticons:voidpet-garden';
@@ -45439,6 +46963,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vsco */
     case Vsco = 'arcticons:vsco';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vscodium */
+    case Vscodium = 'arcticons:vscodium';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:vsim */
     case Vsim = 'arcticons:vsim';
 
@@ -45543,6 +47070,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wakeonlan */
     case Wakeonlan = 'arcticons:wakeonlan';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wakeup-course-schedule */
+    case WakeupCourseSchedule = 'arcticons:wakeup-course-schedule';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:waking-up */
     case WakingUp = 'arcticons:waking-up';
@@ -45841,6 +47371,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:weapon-master */
     case WeaponMaster = 'arcticons:weapon-master';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wear */
+    case Wear = 'arcticons:wear';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wear-flashlight */
     case WearFlashlight = 'arcticons:wear-flashlight';
 
@@ -45888,6 +47421,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:webapps */
     case Webapps = 'arcticons:webapps';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:webassembly */
+    case Webassembly = 'arcticons:webassembly';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:webde-mail */
     case WebdeMail = 'arcticons:webde-mail';
@@ -45990,6 +47526,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:welcia */
     case Welcia = 'arcticons:welcia';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:weldkit-pro */
+    case WeldkitPro = 'arcticons:weldkit-pro';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:welife */
     case Welife = 'arcticons:welife';
@@ -46153,6 +47692,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:whisker */
     case Whisker = 'arcticons:whisker';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:white-noise */
+    case WhiteNoise = 'arcticons:white-noise';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:white-risk */
     case WhiteRisk = 'arcticons:white-risk';
 
@@ -46188,6 +47730,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:whph */
     case Whph = 'arcticons:whph';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:why */
+    case Why = 'arcticons:why';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wi-fi-ar */
     case WiFiAr = 'arcticons:wi-fi-ar';
@@ -46300,6 +47845,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wikihow */
     case Wikihow = 'arcticons:wikihow';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wikiless */
+    case Wikiless = 'arcticons:wikiless';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wikiloc */
     case Wikiloc = 'arcticons:wikiloc';
 
@@ -46314,6 +47862,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wikwok */
     case Wikwok = 'arcticons:wikwok';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wild-hive */
+    case WildHive = 'arcticons:wild-hive';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wild-ksu */
     case WildKsu = 'arcticons:wild-ksu';
@@ -46342,6 +47893,15 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:windfinder */
     case Windfinder = 'arcticons:windfinder';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:windows-10 */
+    case Windows_10 = 'arcticons:windows-10';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:windows-11 */
+    case Windows_11 = 'arcticons:windows-11';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:windscribe-vpn */
+    case WindscribeVpn = 'arcticons:windscribe-vpn';
+
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
      * @see https://icones.js.org/collection/arcticons?icon=arcticons:windscribevpn
@@ -46368,6 +47928,15 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:winlator */
     case Winlator = 'arcticons:winlator';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:winx-launcher */
+    case WinxLauncher = 'arcticons:winx-launcher';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:winx-launcher-foldable */
+    case WinxLauncherFoldable = 'arcticons:winx-launcher-foldable';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:winx-launcher-ultimate */
+    case WinxLauncherUltimate = 'arcticons:winx-launcher-ultimate';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:winzip */
     case Winzip = 'arcticons:winzip';
@@ -46419,6 +47988,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wiz-v2 */
     case WizV2 = 'arcticons:wiz-v2';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wizefiles */
+    case Wizefiles = 'arcticons:wizefiles';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wizestream */
     case Wizestream = 'arcticons:wizestream';
@@ -46507,6 +48079,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:woodoku */
     case Woodoku = 'arcticons:woodoku';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:woodpecker-ci */
+    case WoodpeckerCi = 'arcticons:woodpecker-ci';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:woodturning */
     case Woodturning = 'arcticons:woodturning';
 
@@ -46524,6 +48099,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wooribank */
     case Wooribank = 'arcticons:wooribank';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:woot */
+    case Woot = 'arcticons:woot';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:word-maker */
     case WordMaker = 'arcticons:word-maker';
@@ -46566,6 +48144,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wordreference */
     case Wordreference = 'arcticons:wordreference';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:words-2 */
+    case Words_2 = 'arcticons:words-2';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:words-of-wonders-crossword */
     case WordsOfWondersCrossword = 'arcticons:words-of-wonders-crossword';
@@ -46656,6 +48237,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wow */
     case Wow = 'arcticons:wow';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:woz */
+    case Woz = 'arcticons:woz';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:wpgen */
     case Wpgen = 'arcticons:wpgen';
@@ -47161,6 +48745,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yapi-kredi */
     case YapiKredi = 'arcticons:yapi-kredi';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yarr */
+    case Yarr = 'arcticons:yarr';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yasnac */
     case Yasnac = 'arcticons:yasnac';
 
@@ -47338,6 +48925,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yourlocalweather */
     case Yourlocalweather = 'arcticons:yourlocalweather';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yourls */
+    case Yourls = 'arcticons:yourls';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yourphone */
     case Yourphone = 'arcticons:yourphone';
 
@@ -47358,6 +48948,12 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:youtube */
     case Youtube = 'arcticons:youtube';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:youtube-alt-1 */
+    case YoutubeAlt_1 = 'arcticons:youtube-alt-1';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:youtube-alt-2 */
+    case YoutubeAlt_2 = 'arcticons:youtube-alt-2';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:youtube-create */
     case YoutubeCreate = 'arcticons:youtube-create';
@@ -47446,6 +49042,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yubo */
     case Yubo = 'arcticons:yubo';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yuh */
+    case Yuh = 'arcticons:yuh';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yuito */
     case Yuito = 'arcticons:yuito';
 
@@ -47472,6 +49071,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:yuzu */
     case Yuzu = 'arcticons:yuzu';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:z-sync */
+    case ZSync = 'arcticons:z-sync';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zachtronics */
     case Zachtronics = 'arcticons:zachtronics';
@@ -47617,6 +49219,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zenwatchmanager */
     case Zenwatchmanager = 'arcticons:zenwatchmanager';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zenwell */
+    case Zenwell = 'arcticons:zenwell';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zepeto */
     case Zepeto = 'arcticons:zepeto';
 
@@ -47637,6 +49242,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zeronet */
     case Zeronet = 'arcticons:zeronet';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zerotier */
+    case Zerotier = 'arcticons:zerotier';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zerotier-one */
     case ZerotierOne = 'arcticons:zerotier-one';
@@ -47674,8 +49282,14 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zhihuishu-treenity */
     case ZhihuishuTreenity = 'arcticons:zhihuishu-treenity';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zhipu-qingyan */
+    case ZhipuQingyan = 'arcticons:zhipu-qingyan';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zhuan-zhuan */
     case ZhuanZhuan = 'arcticons:zhuan-zhuan';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zig */
+    case Zig = 'arcticons:zig';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:ziggo-go */
     case ZiggoGo = 'arcticons:ziggo-go';
@@ -47794,6 +49408,9 @@ enum Arcticons: string
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zohomail */
     case Zohomail = 'arcticons:zohomail';
 
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zola */
+    case Zola = 'arcticons:zola';
+
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zomato */
     case Zomato = 'arcticons:zomato';
 
@@ -47841,6 +49458,9 @@ enum Arcticons: string
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zoopla */
     case Zoopla = 'arcticons:zoopla';
+
+    /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zoraxy */
+    case Zoraxy = 'arcticons:zoraxy';
 
     /** @see https://icones.js.org/collection/arcticons?icon=arcticons:zorin */
     case Zorin = 'arcticons:zorin';
